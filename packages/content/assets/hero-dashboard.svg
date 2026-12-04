@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <rect width="1200" height="900" rx="32" fill="#E8EEEA"/>
+  <rect x="48" y="48" width="1104" height="804" rx="20" fill="#fff" stroke="#D5DBD7" stroke-width="2"/>
+  <rect x="48" y="48" width="1104" height="72" rx="20" fill="#3D4541"/>
+  <rect x="48" y="100" width="1104" height="20" fill="#3D4541"/>
+  <circle cx="92" cy="84" r="10" fill="#D9772B"/>
+  <text x="120" y="93" font-family="Outfit, Inter, system-ui, sans-serif" font-size="26" font-weight="600" fill="#fff">Acme Cloud</text>
+  <rect x="80" y="160" width="660" height="500" rx="16" fill="#fff" stroke="#D5DBD7" stroke-width="2"/>
+  <text x="110" y="210" font-family="Outfit, Inter, system-ui, sans-serif" font-size="26" font-weight="600" fill="#222222">Deploys per day</text>
+  <text x="110" y="244" font-family="Outfit, Inter, system-ui, sans-serif" font-size="18" fill="#555555">Sample data</text>
+  <line x1="110" y1="620" x2="710" y2="620" stroke="#D5DBD7" stroke-width="2"/>
+  <rect x="110" y="530" width="32" height="90" rx="4" fill="#4E6658"/><rect x="162" y="490" width="32" height="130" rx="4" fill="#4E6658"/><rect x="214" y="510" width="32" height="110" rx="4" fill="#4E6658"/><rect x="266" y="450" width="32" height="170" rx="4" fill="#4E6658"/><rect x="318" y="470" width="32" height="150" rx="4" fill="#4E6658"/><rect x="370" y="410" width="32" height="210" rx="4" fill="#4E6658"/><rect x="422" y="430" width="32" height="190" rx="4" fill="#4E6658"/><rect x="474" y="370" width="32" height="250" rx="4" fill="#D9772B"/><rect x="526" y="400" width="32" height="220" rx="4" fill="#4E6658"/><rect x="578" y="440" width="32" height="180" rx="4" fill="#4E6658"/>
+  <rect x="772" y="160" width="348" height="236" rx="16" fill="#4E6658"/>
+  <text x="804" y="214" font-family="Outfit, Inter, system-ui, sans-serif" font-size="22" fill="#fff">Service health</text>
+  <text x="804" y="300" font-family="Outfit, Inter, system-ui, sans-serif" font-size="64" font-weight="700" fill="#fff">42/42</text>
+  <text x="804" y="350" font-family="Outfit, Inter, system-ui, sans-serif" font-size="20" fill="#E8EEEA">services passing checks</text>
+  <rect x="772" y="424" width="348" height="236" rx="16" fill="#fff" stroke="#D5DBD7" stroke-width="2"/>
+  <text x="804" y="478" font-family="Outfit, Inter, system-ui, sans-serif" font-size="22" fill="#222222">Monthly spend</text>
+  <polyline points="804,610 860,590 916,600 972,560 1028,570 1084,530" fill="none" stroke="#D9772B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="80" y="692" width="1040" height="128" rx="16" fill="#E8EEEA"/>
+  <circle cx="130" cy="756" r="18" fill="#4E6658"/>
+  <rect x="168" y="740" width="380" height="14" rx="7" fill="#3D4541"/>
+  <rect x="168" y="764" width="260" height="12" rx="6" fill="#555555" opacity=".5"/>
+  <rect x="940" y="736" width="148" height="40" rx="20" fill="#4E6658"/>
+</svg>
