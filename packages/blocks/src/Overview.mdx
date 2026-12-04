@@ -1,0 +1,38 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Overview" />
+
+# Marketing blocks
+
+Page sections for B2B marketing sites. Every block renders from one typed, CMS-neutral data shape defined in `@marketing-blocks/content`, so the same component works whether the page came from Sanity, WordPress, or the in-memory sample data these stories use.
+
+## How blocks get data
+
+- Each block takes a `block` prop: the normalized object for that section, validated by its Zod schema before it gets here.
+- Blocks never fetch. The page loads its data on the server and passes it down.
+- `components` swaps in framework pieces. The defaults are a plain `<img>` and `<a>`; a Next.js app passes `next/image` and `next/link`.
+
+## Design tokens
+
+| Token | Value | Use |
+|---|---|---|
+| `accent` | `#4E6658` | Buttons, links, icons |
+| `accent-strong` | `#3F5449` | Hover states |
+| `highlight` | `#D9772B` | Decorative marks, badges with dark text |
+| `band` | `#E8EEEA` | Light section backgrounds |
+| `rule` | `#D5DBD7` | Dividers and card borders |
+| `heading` | `#3D4541` | Headings |
+| `ink` | `#222222` | Body text |
+| `muted` | `#555555` | Secondary text, form borders |
+
+Fonts: Outfit for display text, Inter for headings, Lato for body text.
+
+## Accessibility
+
+Every story runs as a test with axe checks that fail on any violation. Blocks also:
+
+- use real landmarks and heading levels (the hero owns the page's only `h1`),
+- show a visible focus ring on every control,
+- stop motion for users who ask for reduced motion, and give looping animations a pause control.
+
+All people, companies, quotes, prices, and figures in these stories belong to the fictional Acme Cloud brand.

@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@import "../src/styles.css";
+
+/* Storybook stands in for the app here: the app sets the page font and colors. */
+body {
+  @apply bg-white font-body text-ink antialiased;
+}
