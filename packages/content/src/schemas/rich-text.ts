@@ -43,9 +43,11 @@ export const headingNodeSchema = z.object({
   children: z.array(inlineNodeSchema),
 });
 
+// Lists nest. The getters' return types are spelled out so declaration
+// files keep the recursive type instead of eliding it to `any`.
 export const listItemSchema = z.object({
   children: z.array(inlineNodeSchema),
-  get sublist() {
+  get sublist(): z.ZodOptional<typeof listNodeSchema> {
     return listNodeSchema.optional();
   },
 });
@@ -53,7 +55,7 @@ export const listItemSchema = z.object({
 export const listNodeSchema = z.object({
   type: z.literal('list'),
   ordered: z.boolean(),
-  get items() {
+  get items(): z.ZodArray<typeof listItemSchema> {
     return z.array(listItemSchema).min(1);
   },
 });
