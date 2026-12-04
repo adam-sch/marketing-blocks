@@ -7,6 +7,19 @@ const sourceCondition = '@marketing-blocks/source';
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  optimizeDeps: {
+    // Pre-bundle up front so the first test run doesn't re-optimize and reload mid-run.
+    include: [
+      'react',
+      'react-dom',
+      'react-dom/client',
+      'react/jsx-runtime',
+      'react/jsx-dev-runtime',
+      'lucide-react',
+      'lottie-web/build/player/lottie_light.js',
+      'zod',
+    ],
+  },
   resolve: {
     conditions: [sourceCondition, ...defaultClientConditions],
   },
