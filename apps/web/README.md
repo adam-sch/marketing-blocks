@@ -27,7 +27,24 @@ To fill a Sanity dataset with the same sample content, run `pnpm --filter @marke
 - **Redirects** from the CMS are answered in `proxy.ts` with a real `308` or `307`.
 - **Images** go through `next/image` with a loader (`lib/image-loader.ts`) that asks the Sanity image CDN for the right width and format, so Next.js doesn't re-process them.
 
-[ADR 002](../../docs/adr/002-rendering-and-routing.md) explains these choices.
+- **Publishing** expires the cache: a Sanity webhook POSTs to `/api/revalidate`, which checks its signature and expires the `sanity` cache tag.
+
+[ADR 002](../../docs/adr/002-rendering-and-routing.md) and [ADR 003](../../docs/adr/003-caching-and-revalidation.md) explain these choices.
+
+## Revalidation webhook
+
+In [sanity.io/manage](https://www.sanity.io/manage), open the project, then **API → Webhooks → Create webhook**:
+
+| Field       | Value                                   |
+| ----------- | --------------------------------------- |
+| URL         | `https://<your site>/api/revalidate`    |
+| Dataset     | `production`                            |
+| Trigger on  | Create, Update, Delete                  |
+| Projection  | `{_type, _id}`                          |
+| HTTP method | `POST`                                  |
+| Secret      | The value of `SANITY_REVALIDATE_SECRET` |
+
+The route answers `401` to an unsigned or wrongly signed request and `500` when the secret isn't set on the server.
 
 ## Tests
 

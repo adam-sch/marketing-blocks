@@ -20,6 +20,7 @@
     "@marketing-blocks/blocks": "workspace:*",
     "@marketing-blocks/content": "workspace:*",
     "@sanity/client": "8.18.0",
+    "@sanity/webhook": "4.0.4",
     "lucide-react": "^1.87.0",
     "next": "16.5.1",
     "react": "19.3.1",
