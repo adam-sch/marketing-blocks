@@ -75,9 +75,12 @@ The `acme-blocks` plugin sends the request itself when pages, resources, redirec
 
 ## Tests
 
-| Command                                        | What it runs                                                                             |
-| ---------------------------------------------- | ---------------------------------------------------------------------------------------- |
-| `pnpm --filter @marketing-blocks/web test`     | Unit tests for the helpers in `lib/`                                                     |
-| `pnpm --filter @marketing-blocks/web test:e2e` | Playwright against the production build, desktop and mobile: axe, routing, no-JS filters |
+| Command                                                  | What it runs                                                                                                        |
+| -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| `pnpm --filter @marketing-blocks/web test`               | Unit tests for the helpers in `lib/`                                                                                |
+| `pnpm --filter @marketing-blocks/web test:e2e`           | Playwright against the production build, desktop and mobile: axe, keyboard, routing, no-JS filters                  |
+| `pnpm --filter @marketing-blocks/web test:visual:docker` | Full-page visual snapshots of the kitchen sink, home, pricing, and resources pages, in the Playwright image CI uses |
 
 Run `pnpm build` before `test:e2e`; it starts `next start` on port 3200 with the sample content.
+
+Visual snapshots compare against the baselines in `e2e/visual.spec.ts-snapshots`. Rendering differs slightly between machines, so they run in the official Playwright Docker image, locally and in CI. After an intended visual change, run `pnpm --filter @marketing-blocks/web test:visual:docker --update-snapshots`, look at the new images, and commit them.
