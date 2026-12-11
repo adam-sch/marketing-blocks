@@ -75,6 +75,34 @@ function acme_blocks_register_graphql_types(): void {
 		)
 	);
 
+	// The terms connections sort by name. These keep the order an editor
+	// assigned the terms in, which the taxonomies record (`sort`).
+	$ordered_terms = fn( string $taxonomy ) => function ( Post $post, $args, AppContext $context ) use ( $taxonomy ) {
+		$terms = wp_get_object_terms( $post->databaseId, $taxonomy, array( 'orderby' => 'term_order' ) );
+		if ( is_wp_error( $terms ) ) {
+			return array();
+		}
+		return array_map( fn( WP_Term $term ) => DataSource::resolve_term_object( $term->term_id, $context ), $terms );
+	};
+	register_graphql_field(
+		'AcmeResource',
+		'orderedTypes',
+		array(
+			'type'        => array( 'list_of' => 'AcmeResourceType' ),
+			'description' => __( 'Resource types in the order they were assigned.', 'acme-blocks' ),
+			'resolve'     => $ordered_terms( 'acme_resource_type' ),
+		)
+	);
+	register_graphql_field(
+		'AcmeResource',
+		'orderedTopics',
+		array(
+			'type'        => array( 'list_of' => 'AcmeTopic' ),
+			'description' => __( 'Topics in the order they were assigned.', 'acme-blocks' ),
+			'resolve'     => $ordered_terms( 'acme_topic' ),
+		)
+	);
+
 	register_graphql_object_type(
 		'AcmeSiteSettings',
 		array(
