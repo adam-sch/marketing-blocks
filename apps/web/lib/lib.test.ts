@@ -10,7 +10,7 @@ import { resolveCms } from './cms';
 import imageLoader from './image-loader';
 import { pageMetadata } from './metadata';
 import { pageSegments, pathForSlug, slugFromParams } from './page-segments';
-import { findRedirect, memoizeWithTtl } from './redirects';
+import { findRedirect, memoizeWithTtl, normalizePath } from './redirects';
 import { decodeResourceQuery, resourceQueryRewrite } from './resource-query-route';
 
 describe('resolveCms', () => {
@@ -205,5 +205,16 @@ describe('resourceQueryRewrite', () => {
     const target = rewrite('/resources?q=a%26b+c&type=webinar') ?? '';
     const segment = target.split('/')[2] ?? '';
     expect(decodeResourceQuery(segment)).toEqual({ type: 'webinar', q: 'a&b c' });
+  });
+});
+
+describe('normalizePath', () => {
+  it('decodes and drops a trailing slash', () => {
+    expect(normalizePath('/caf%C3%A9/')).toBe('/café');
+    expect(normalizePath('/')).toBe('/');
+  });
+
+  it('keeps a malformed escape as is', () => {
+    expect(normalizePath('/%E0%A4%A')).toBe('/%E0%A4%A');
   });
 });

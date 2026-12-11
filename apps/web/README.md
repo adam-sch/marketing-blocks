@@ -24,7 +24,7 @@ To fill a Sanity dataset with the same sample content, run `pnpm --filter @marke
 
 - **Pages** prerender at build time from `generateStaticParams`. Every CMS read goes through a `'use cache'` function in `lib/content.ts` with `cacheLife('max')`, tagged so a CMS webhook can expire it.
 - **Resource lists** prerender their first page. `proxy.ts` rewrites a filtered request (`/resources?topic=security`) to `app/resource-query`, which renders before responding, so results are in the HTML without JavaScript.
-- **Redirects** from the CMS are answered in `proxy.ts` with a real `308` or `307`.
+- **Redirects** from the CMS are answered in `proxy.ts` with a real `308` or `307`, and **unknown paths** get the static 404 page with a real `404`.
 - **Images** go through `next/image` with a loader (`lib/image-loader.ts`) that asks the Sanity image CDN for the right width and format, so Next.js doesn't re-process them.
 
 - **Publishing** expires the cache: a Sanity webhook POSTs to `/api/revalidate`, which checks its signature and expires the `sanity` cache tag.
