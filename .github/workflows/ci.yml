@@ -45,6 +45,15 @@ jobs:
       - name: Build packages
         run: pnpm build
 
+      - name: Check the Sanity schema
+        run: |
+          pnpm --filter @marketing-blocks/sanity-studio schema:validate
+          pnpm --filter @marketing-blocks/sanity-studio exec sanity schema extract --path schema.json
+          git diff --exit-code -- cms/sanity/schema.json || {
+            echo "::error::cms/sanity/schema.json is out of date. Run pnpm --filter @marketing-blocks/sanity-studio schema:extract and commit it."
+            exit 1
+          }
+
       - name: Build Storybook
         run: pnpm build-storybook
 
