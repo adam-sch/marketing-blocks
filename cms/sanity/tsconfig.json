@@ -1,0 +1,9 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["es2023", "dom"],
+    "jsx": "react-jsx",
+    "types": ["node"]
+  },
+  "include": ["src", "sanity.config.ts", "sanity.cli.ts", "scripts", "vitest.config.ts"]
+}
