@@ -37,66 +37,43 @@ flowchart LR
     R[BlockRenderer]
     B[Hero, Pricing, FAQ, ...]
   end
-  S -.->|Phase 2| A
+  S --> A
   W -.->|Phase 3| A
   M --> A
   A -->|validate| Z --> P --> R --> B
 ```
 
-| Package                                | What it does                                                                                                                                                                                            |
-| -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [`packages/content`](packages/content) | Zod schemas and types for blocks, pages, site settings, resources, and redirects; the `ContentAdapter` interface; validation; URL helpers for resource filters; an in-memory adapter and sample content |
-| [`packages/blocks`](packages/blocks)   | React components for every block, `BlockRenderer`, design tokens, and Storybook                                                                                                                         |
+| Package                                              | What it does                                                                                                                                                                                            |
+| ---------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [`packages/content`](packages/content)               | Zod schemas and types for blocks, pages, site settings, resources, and redirects; the `ContentAdapter` interface; validation; URL helpers for resource filters; an in-memory adapter and sample content |
+| [`packages/blocks`](packages/blocks)                 | React components for every block, `BlockRenderer`, design tokens, and Storybook                                                                                                                         |
+| [`packages/adapter-sanity`](packages/adapter-sanity) | GROQ queries, generated query types, and mappers from Sanity documents to the normalized model                                                                                                          |
+| [`cms/sanity`](cms/sanity)                           | Sanity Studio schemas for every block and document, and a script that seeds a dataset with the sample content                                                                                           |
+| [`apps/web`](apps/web)                               | The Next.js 16 site: prerendered pages, filtered resource views, CMS redirects, and end-to-end tests                                                                                                    |
 
 ### Key decisions
 
 - [ADR 001: normalize CMS data at the adapter boundary](docs/adr/001-normalize-at-adapter-boundary.md)
+- [ADR 002: prerender every page, and keep filtered views blocking](docs/adr/002-rendering-and-routing.md)
 - **TypeScript 7 and Biome.** TypeScript 7 is the current release, but `typescript-eslint` doesn't support it yet, so Biome handles linting and formatting. Storybook still needs the TypeScript 6 API to read prop types, so `packages/blocks` installs both side by side.
 - **Source condition for development.** Packages export their TypeScript source under a custom `@marketing-blocks/source` condition. Typecheck, tests, and Storybook use the source directly; `pnpm build` emits `dist/` with declarations for everything else.
 
-## Using the blocks in a Next.js app
+## The Next.js app
 
-`apps/web` arrives in Phase 2. It will wire a page like this:
+[`apps/web`](apps/web) renders every page from the CMS chosen with `CMS=` (the sample content by default):
 
 ```tsx
-// app/[[...slug]]/page.tsx
-import { loadResourceLists, type SearchParams } from '@marketing-blocks/content';
-import { BlockRenderer } from '@marketing-blocks/blocks';
-import { notFound } from 'next/navigation';
-import { adapter } from '@/lib/content'; // picks Sanity or WordPress from CMS=…
-import { blockComponents } from '@/lib/block-components'; // next/image and next/link wrappers
-
-type Props = {
-  params: Promise<{ slug?: string[] }>;
-  searchParams: Promise<SearchParams>;
-};
-
-export default async function Page({ params, searchParams }: Props) {
-  const { slug = [] } = await params;
-  const page = await adapter.getPage(slug.join('/'), { preview: false });
+// app/[[...slug]]/page.tsx (simplified)
+export default async function CmsPage({ params }: Props) {
+  const page = await getPage(slugFromParams((await params).slug)); // 'use cache', tagged for revalidation
   if (!page) notFound();
-
-  // Resource lists keep their state in the URL, so the request's search params
-  // are the whole state: parse them, fetch on the server, render.
-  const query = await searchParams;
-  const resources = await loadResourceLists(page.blocks, adapter, query);
-
-  return (
-    <main>
-      <BlockRenderer
-        blocks={page.blocks}
-        pathname={`/${page.slug}`}
-        searchParams={query}
-        resources={resources}
-        components={blockComponents}
-      />
-    </main>
-  );
+  return <PageBlocks page={page} />; // BlockRenderer with next/image and next/link
 }
 ```
 
+- Every page prerenders, including the resource center's default view. Filtered views (`?topic=security`) are rewritten by `proxy.ts` to a route that renders before responding, so the results are in the HTML without JavaScript. [ADR 002](docs/adr/002-rendering-and-routing.md) explains why.
 - `parseResourceQuery` treats the URL as untrusted: unknown types and topics are ignored, the page number is clamped, and search text is trimmed and capped.
-- Reading `searchParams` makes a request dynamic. Phase 2 keeps pages without a resource list static and records the caching approach in an ADR.
+- CMS redirects answer with a real `308` or `307` from `proxy.ts`.
 - Styles: import Tailwind, then `@import "@marketing-blocks/blocks/styles.css";`. Set `--mb-font-display`, `--mb-font-heading`, and `--mb-font-body` with `next/font` to load Outfit, Inter, and Lato.
 
 ## Run it locally
@@ -105,10 +82,11 @@ Requires Node.js 22.12 or later and pnpm 10.
 
 ```bash
 pnpm install
-pnpm storybook   # http://localhost:6006
+pnpm storybook                              # http://localhost:6006
+pnpm --filter @marketing-blocks/web dev     # http://localhost:3000, on the sample content
 ```
 
-There are no environment variables yet. The CMS phases will add an `.env.example`.
+No environment variables are needed for the sample content. To read from Sanity, see [`apps/web/.env.example`](apps/web/.env.example) and [`cms/sanity`](cms/sanity).
 
 | Command                | What it does                                                                     |
 | ---------------------- | -------------------------------------------------------------------------------- |
@@ -116,7 +94,8 @@ There are no environment variables yet. The CMS phases will add an `.env.example
 | `pnpm test`            | Unit tests, plus every story rendered in Chromium with interaction tests and axe |
 | `pnpm typecheck`       | TypeScript in strict mode across the workspace                                   |
 | `pnpm lint`            | Biome lint and format check                                                      |
-| `pnpm build`           | Build `dist/` for each package                                                   |
+| `pnpm test:e2e`        | Playwright end-to-end tests of the web app, desktop and mobile (after a build)   |
+| `pnpm build`           | Build `dist/` for each package and the web app                                   |
 | `pnpm build-storybook` | Static Storybook in `packages/blocks/storybook-static`                           |
 | `pnpm check`           | All of the above, in order                                                       |
 
@@ -126,7 +105,8 @@ Story tests run in Chromium through Playwright. Install it once with `pnpm --fil
 
 - **Unit tests (Vitest):** schemas, validation modes, URL query parsing, the in-memory adapter, rich-text flattening, JSON-LD escaping, price and date formatting, and server-rendered output (for example, that the resource list renders a working GET form with no client code).
 - **Story tests (Storybook + Vitest browser mode):** every story renders in Chromium and must pass axe. Interaction tests cover the pricing toggle (mouse and arrow keys), the resource filters (filter, search, clear, paginate), the logo marquee's pause control, the Lottie pause control, and the FAQ disclosures.
-- **CI (GitHub Actions):** on every pull request and every push to `main`: install, typecheck, Biome, unit and story tests, package builds, and a Storybook build uploaded as an artifact.
+- **End-to-end tests (Playwright):** the production build on the sample content, desktop and mobile. Every page passes axe; the tests also cover redirect status codes, the 404 page, canonical URLs and the sitemap, the pricing toggle, the menus, and the resource filters with and without JavaScript.
+- **CI (GitHub Actions):** on every pull request and every push to `main`: install, Biome, builds, typecheck, unit and story tests, end-to-end tests, Sanity schema and query type checks, and a Storybook build uploaded as an artifact.
 
 ## Roadmap
 
