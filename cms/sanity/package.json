@@ -29,6 +29,9 @@
       "types": "./dist/index.d.ts",
       "default": "./dist/index.js"
     },
+    "./seed": {
+      "@marketing-blocks/source": "./src/seed/to-documents.ts"
+    },
     "./package.json": "./package.json"
   },
   "scripts": {

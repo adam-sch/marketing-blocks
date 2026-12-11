@@ -51,6 +51,7 @@ flowchart LR
 | [`packages/adapter-wordpress`](packages/adapter-wordpress) | WPGraphQL queries and mappers from Gutenberg blocks, menus, and resources to the normalized model                                                                                                       |
 | [`cms/sanity`](cms/sanity)                                 | Sanity Studio schemas for every block and document, and a script that seeds a dataset with the sample content                                                                                           |
 | [`cms/wordpress`](cms/wordpress)                           | Local WordPress (wp-env), the `acme-blocks` plugin with a block per normalized block, and a WP-CLI seed for the sample content                                                                          |
+| [`packages/contract`](packages/contract)                   | Contract tests: the memory, Sanity, and WordPress adapters must serve the sample content identically                                                                                                    |
 | [`apps/web`](apps/web)                                     | The Next.js 16 site: prerendered pages, filtered resource views, CMS redirects, and end-to-end tests                                                                                                    |
 
 ### Key decisions

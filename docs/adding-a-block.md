@@ -43,4 +43,4 @@ A block touches every layer, from the content model to each CMS. Work through th
 
 ## Contract
 
-- [ ] Add the block to the shared page in both CMSs, re-record fixtures, and confirm the adapter contract test still produces deep-equal pages.
+- [ ] Run `pnpm --filter @marketing-blocks/contract test`. With the block in the kitchen-sink page and the WordPress fixtures re-recorded, the memory, Sanity, and WordPress adapters must produce deep-equal pages.

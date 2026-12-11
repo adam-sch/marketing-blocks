@@ -1,0 +1,21 @@
+{
+  "name": "@marketing-blocks/contract",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Adapter contract tests: every CMS adapter serves the sample content identically.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@marketing-blocks/adapter-sanity": "workspace:*",
+    "@marketing-blocks/adapter-wordpress": "workspace:*",
+    "@marketing-blocks/content": "workspace:*",
+    "@marketing-blocks/sanity-studio": "workspace:*",
+    "@types/node": "^22.20.7",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}
