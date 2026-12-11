@@ -48,7 +48,7 @@ jobs:
       - name: Check the Sanity schema
         run: |
           pnpm --filter @marketing-blocks/sanity-studio schema:validate
-          pnpm --filter @marketing-blocks/sanity-studio exec sanity schema extract --path schema.json
+          pnpm --filter @marketing-blocks/sanity-studio exec sanity schema extract --path schema.json --force
           git diff --exit-code -- cms/sanity/schema.json || {
             echo "::error::cms/sanity/schema.json is out of date. Run pnpm --filter @marketing-blocks/sanity-studio schema:extract and commit it."
             exit 1

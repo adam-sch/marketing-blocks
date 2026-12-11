@@ -32,7 +32,7 @@
     "dev": "sanity dev --port 3333",
     "studio:build": "sanity build",
     "deploy": "sanity deploy",
-    "schema:extract": "pnpm --filter @marketing-blocks/content build && sanity schema extract --path schema.json",
+    "schema:extract": "pnpm --filter @marketing-blocks/content build && sanity schema extract --path schema.json --force",
     "schema:validate": "sanity schema validate",
     "typecheck": "tsc -p tsconfig.json",
     "test": "vitest run"
