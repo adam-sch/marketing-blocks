@@ -12,7 +12,7 @@ Marketing content changes when an editor publishes, not on a schedule. Time-base
 - **Cache every CMS read for as long as possible.** Each read in `apps/web/lib/content.ts` is a `'use cache'` function with `cacheLife('max')`. The Sanity adapter tags each read `sanity` plus `sanity:<kind>` (`page`, `resource`, `settings`, `redirect`), and the app passes those tags to `cacheTag`. Pages built from those reads, including prerendered pages, carry the same tags.
 - **Expire on publish.** A Sanity webhook on create, update, and delete POSTs to `/api/revalidate`. The route checks the `sanity-webhook-signature` header with `@sanity/webhook`, rejects requests signed more than five minutes ago, and calls `revalidateTag('sanity', { expire: 0 })`, so the next request renders fresh content rather than one stale response first.
 - **Expire everything, not one document's pages.** A page's slug appears in other pages' links and in the menus; a resource appears in every list that matches it; site settings appear on every page. Working out the affected pages per document is error-prone, and a marketing site is small enough to re-render after each publish. The `sanity:<kind>` tags are there if a larger site needs finer expiry.
-- **Redirects refresh within a minute.** `proxy.ts` can't use the data cache, so it memoizes the redirect list for 60 seconds per server instance.
+- **Redirects and the page list refresh within a minute.** `proxy.ts` can't use the data cache, so it memoizes the redirect list and the published page paths for 60 seconds per server instance.
 - **Drafts are never cached.** Draft reads skip the Sanity CDN and the data cache, so an editor previewing a change always sees the latest draft.
 
 ## Consequences
@@ -20,4 +20,4 @@ Marketing content changes when an editor publishes, not on a schedule. Time-base
 - Published pages are static between publishes, and a publish shows on the next request.
 - A burst of publishes re-renders each page once per publish that precedes a visit. Pages render from cached-on-demand reads, so the cost is small.
 - The webhook needs `SANITY_REVALIDATE_SECRET` on the server and the same secret in Sanity's webhook settings. Without the secret the route refuses every request and logs why.
-- A new redirect can take up to a minute to apply on each server instance.
+- A new redirect or a new page can take up to a minute to apply on each server instance.

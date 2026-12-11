@@ -22,23 +22,26 @@ test.describe('an unknown page', () => {
   test.use({ allowedConsoleErrors: [/status of 404/] });
 
   test('shows the 404 page and is not indexed', async ({ page }) => {
-    await page.goto('/no-such-page');
+    const response = await page.goto('/no-such-page');
+    expect(response?.status()).toBe(404);
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Page not found');
+    await expect(page.getByRole('banner')).toBeVisible();
     await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
   });
 });
 
-test('crawlers get a 404 status for an unknown page', async ({ request }) => {
-  const response = await request.get('/no-such-page', {
-    headers: { 'user-agent': GOOGLEBOT },
-  });
-  expect(response.status()).toBe(404);
+test('unknown pages answer with a real 404 status', async ({ request }) => {
+  for (const userAgent of [GOOGLEBOT, 'Mozilla/5.0 (X11; Linux x86_64) Chrome/140.0']) {
+    for (const path of ['/no-such-page', '/no-such-page?topic=security', '/resource-query/abc']) {
+      const response = await request.get(path, { headers: { 'user-agent': userAgent } });
+      expect(response.status(), `${path} for ${userAgent}`).toBe(404);
+      expect(await response.text()).toContain('Page not found');
+    }
+  }
 });
 
 test('the home page is not reachable at its own slug', async ({ request }) => {
-  const response = await request.get('/home', {
-    headers: { 'user-agent': GOOGLEBOT },
-  });
+  const response = await request.get('/home');
   expect(response.status()).toBe(404);
 });
 
@@ -57,4 +60,18 @@ test('pages declare a canonical URL', async ({ page }) => {
     'href',
     'https://acme-cloud.example/pricing',
   );
+});
+
+test('draft mode is off unless the site reads from Sanity with a token', async ({ request }) => {
+  const response = await request.get('/api/draft-mode/enable?sanity-preview-secret=guess', {
+    maxRedirects: 0,
+  });
+  expect(response.status()).toBe(404);
+  expect(response.headers()['set-cookie'] ?? '').not.toContain('__prerender_bypass');
+});
+
+test('the Studio is served at /studio without the site chrome', async ({ request }) => {
+  const response = await request.get('/studio');
+  expect(response.status()).toBe(200);
+  expect(await response.text()).not.toContain('Skip to content');
 });
