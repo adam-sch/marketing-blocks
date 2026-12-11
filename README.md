@@ -49,6 +49,7 @@ flowchart LR
 | [`packages/blocks`](packages/blocks)                 | React components for every block, `BlockRenderer`, design tokens, and Storybook                                                                                                                         |
 | [`packages/adapter-sanity`](packages/adapter-sanity) | GROQ queries, generated query types, and mappers from Sanity documents to the normalized model                                                                                                          |
 | [`cms/sanity`](cms/sanity)                           | Sanity Studio schemas for every block and document, and a script that seeds a dataset with the sample content                                                                                           |
+| [`cms/wordpress`](cms/wordpress)                     | Local WordPress (wp-env), the `acme-blocks` plugin with a block per normalized block, and a WP-CLI seed for the sample content                                                                          |
 | [`apps/web`](apps/web)                               | The Next.js 16 site: prerendered pages, filtered resource views, CMS redirects, and end-to-end tests                                                                                                    |
 
 ### Key decisions
@@ -56,6 +57,7 @@ flowchart LR
 - [ADR 001: normalize CMS data at the adapter boundary](docs/adr/001-normalize-at-adapter-boundary.md)
 - [ADR 002: prerender every page, and keep filtered views blocking](docs/adr/002-rendering-and-routing.md)
 - [ADR 003: cache CMS reads until a publish expires them](docs/adr/003-caching-and-revalidation.md)
+- [ADR 004: WordPress blocks use native attributes, not ACF Blocks](docs/adr/004-wordpress-blocks-native-attributes.md)
 - **TypeScript 7 and Biome.** TypeScript 7 is the current release, but `typescript-eslint` doesn't support it yet, so Biome handles linting and formatting. Storybook still needs the TypeScript 6 API to read prop types, so `packages/blocks` installs both side by side.
 - **Source condition for development.** Packages export their TypeScript source under a custom `@marketing-blocks/source` condition. Typecheck, tests, and Storybook use the source directly; `pnpm build` emits `dist/` with declarations for everything else.
 
