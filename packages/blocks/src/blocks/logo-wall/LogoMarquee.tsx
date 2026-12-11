@@ -9,8 +9,6 @@ export interface LogoMarqueeProps {
   children: ReactNode;
 }
 
-const edgeFade = 'linear-gradient(to right, transparent, black 8%, black 92%, transparent)';
-
 /**
  * Scrolls logos sideways in a loop. Motion that runs longer than five
  * seconds needs a way to stop it (WCAG 2.2.2), so a pause button sits under
@@ -22,10 +20,8 @@ export function LogoMarquee({ children }: LogoMarqueeProps) {
 
   return (
     <div>
-      <div
-        className="overflow-hidden motion-reduce:overflow-visible"
-        style={{ maskImage: edgeFade }}
-      >
+      {/* Fade the edges while the track moves; a still row needs no fade. */}
+      <div className="overflow-hidden motion-safe:[mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)] motion-reduce:overflow-visible">
         <div
           data-testid="marquee-track"
           className={cx(

@@ -19,6 +19,7 @@ function sourceFiles(dir: string): string[] {
  */
 const expectedClientModules = [
   'blocks/logo-wall/LogoMarquee.tsx',
+  'blocks/pricing/BillingPeriodToggle.tsx',
   'lib/use-prefers-reduced-motion.ts',
   'media/LottiePlayer.tsx',
 ];
