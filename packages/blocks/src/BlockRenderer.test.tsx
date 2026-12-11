@@ -34,6 +34,16 @@ describe('BlockRenderer', () => {
     expect(later).not.toContain('fetchPriority="high"');
   });
 
+  it('counts positions from firstIndex when a page renders blocks in groups', () => {
+    const [hero] = kitchenSinkPage.blocks;
+    if (hero?.type !== 'hero') throw new Error('expected a hero first');
+
+    const laterGroup = renderToStaticMarkup(
+      <BlockRenderer blocks={[hero]} pathname="/" firstIndex={3} />,
+    );
+    expect(laterGroup).not.toContain('fetchPriority="high"');
+  });
+
   it('warns when a resource list has no results loaded', () => {
     const warn = vi.spyOn(console, 'warn').mockImplementation(() => {});
     renderToStaticMarkup(<BlockRenderer blocks={[resourceListBlock]} pathname="/resources" />);
