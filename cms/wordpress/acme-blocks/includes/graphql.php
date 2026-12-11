@@ -226,8 +226,24 @@ function acme_blocks_resolve_resource_search( $root, array $args, AppContext $co
 		'no_found_rows'    => false,
 	);
 	$query      = new WP_Query( $query_args );
+	$total      = (int) $query->found_posts;
+	// WP_Query only counts matches when the page has posts. A page past the
+	// end still reports the total, so pagination can link back.
+	if ( 0 === $total && $page > 1 ) {
+		$count = new WP_Query(
+			array_merge(
+				$query_args,
+				array(
+					'posts_per_page' => 1,
+					'offset'         => 0,
+					'fields'         => 'ids',
+				)
+			)
+		);
+		$total = (int) $count->found_posts;
+	}
 	return array(
-		'total' => (int) $query->found_posts,
+		'total' => $total,
 		'items' => array_map( fn( $post ) => DataSource::resolve_post_object( $post->ID, $context ), $query->posts ),
 	);
 }
