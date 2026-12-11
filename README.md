@@ -73,7 +73,7 @@ export default async function CmsPage({ params }: Props) {
 
 - Every page prerenders, including the resource center's default view. Filtered views (`?topic=security`) are rewritten by `proxy.ts` to a route that renders before responding, so the results are in the HTML without JavaScript. [ADR 002](docs/adr/002-rendering-and-routing.md) explains why.
 - `parseResourceQuery` treats the URL as untrusted: unknown types and topics are ignored, the page number is clamped, and search text is trimmed and capped.
-- CMS redirects answer with a real `308` or `307` from `proxy.ts`.
+- CMS redirects answer with a real `308` or `307` from `proxy.ts`, and unknown paths with a real `404`.
 - Styles: import Tailwind, then `@import "@marketing-blocks/blocks/styles.css";`. Set `--mb-font-display`, `--mb-font-heading`, and `--mb-font-body` with `next/font` to load Outfit, Inter, and Lato.
 
 ## Run it locally
