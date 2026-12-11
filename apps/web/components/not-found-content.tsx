@@ -1,6 +1,7 @@
 import Link from 'next/link';
 
-export default function NotFound() {
+/** The body of the 404 page. */
+export function NotFoundContent() {
   return (
     <section className="mx-auto max-w-3xl px-6 py-24 text-center lg:px-8">
       <p className="font-heading font-semibold text-accent">404</p>

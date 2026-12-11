@@ -28,6 +28,14 @@ export async function getPage(slug: string): Promise<Page | null> {
   return getAdapter().getPage(slug, { preview: false });
 }
 
+/**
+ * A page with its drafts applied, for draft mode. Never cached: an editor
+ * should see each change on the next load.
+ */
+export async function getDraftPage(slug: string): Promise<Page | null> {
+  return getAdapter().getPage(slug, { preview: true });
+}
+
 export async function getAllPageSlugs(): Promise<string[]> {
   'use cache';
   cacheLife('max');
