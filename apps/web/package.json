@@ -1,0 +1,40 @@
+{
+  "name": "@marketing-blocks/web",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Next.js site that renders marketing pages from any CMS through the normalized content model.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "predev": "pnpm --filter \"@marketing-blocks/web^...\" build && node scripts/copy-fixture-assets.mjs",
+    "dev": "next dev -H 0.0.0.0",
+    "prebuild": "node scripts/copy-fixture-assets.mjs",
+    "build": "next build",
+    "start": "next start -H 0.0.0.0",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@marketing-blocks/adapter-sanity": "workspace:*",
+    "@marketing-blocks/blocks": "workspace:*",
+    "@marketing-blocks/content": "workspace:*",
+    "@sanity/client": "8.18.0",
+    "lucide-react": "^1.87.0",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.66.0",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "^22.20.7",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@typescript/native": "npm:typescript@7.0.2",
+    "tailwindcss": "4.3.5",
+    "typescript": "npm:@typescript/typescript6@6.0.2",
+    "vitest": "5.1.2"
+  }
+}
