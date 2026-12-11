@@ -37,10 +37,20 @@ await adapter.getRedirects();
 for (const query of resourceQueries as ResourceQuery[]) await adapter.getResources(query);
 
 // Uploads are served from the local WordPress host. The fixtures use a fixed
-// origin so re-recording elsewhere doesn't churn the file.
+// origin so re-recording elsewhere doesn't churn the file. Block attributes
+// hold JSON strings, where slashes are escaped, so both forms are replaced.
 const origin = new URL(endpoint).origin;
-const json = JSON.stringify(recorded, null, 2)
-  .replaceAll(origin.replaceAll('/', '\\/'), 'https:\\/\\/wp.example.com')
-  .replaceAll(origin, 'https://wp.example.com');
+const fixedOrigin = 'https://wp.example.com';
+const escapeSlashes = (url: string) => url.replaceAll('/', '\\/');
+const json = JSON.stringify(
+  recorded,
+  (_, value) =>
+    typeof value === 'string'
+      ? value
+          .replaceAll(origin, fixedOrigin)
+          .replaceAll(escapeSlashes(origin), escapeSlashes(fixedOrigin))
+      : value,
+  2,
+);
 writeFileSync(output, `${json}\n`);
 process.stdout.write(`Recorded ${Object.keys(recorded).length} responses to ${output.pathname}\n`);

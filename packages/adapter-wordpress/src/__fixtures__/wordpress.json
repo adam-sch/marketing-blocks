@@ -47,7 +47,7 @@
             "subheading": "Acme Cloud gives platform teams one workflow for deploys, monitoring, and access control, so product teams can ship without waiting on tickets.",
             "primaryCta": "{\"label\":\"Start free trial\",\"href\":\"\\/signup\"}",
             "secondaryCta": "{\"label\":\"Book a demo\",\"href\":\"\\/demo\"}",
-            "media": "{\"kind\":\"image\",\"id\":9,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/hero-dashboard.svg\",\"alt\":\"Acme Cloud dashboard showing service health, deploy activity, and monthly spend\",\"width\":1200,\"height\":900}",
+            "media": "{\"kind\":\"image\",\"id\":9,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/hero-dashboard.svg\",\"alt\":\"Acme Cloud dashboard showing service health, deploy activity, and monthly spend\",\"width\":1200,\"height\":900}",
             "variant": "split"
           }
         },
@@ -59,7 +59,7 @@
           "attributes": {
             "anchor": null,
             "heading": "Trusted by teams at these fictional companies",
-            "logos": "[{\"id\":10,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/acme-freight.svg\",\"alt\":\"Acme Freight\",\"width\":200,\"height\":64},{\"id\":11,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/acme-health.svg\",\"alt\":\"Acme Health\",\"width\":200,\"height\":64},{\"id\":12,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/acme-bank.svg\",\"alt\":\"Acme Bank\",\"width\":200,\"height\":64},{\"id\":13,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/acme-energy.svg\",\"alt\":\"Acme Energy\",\"width\":200,\"height\":64},{\"id\":14,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/acme-retail.svg\",\"alt\":\"Acme Retail\",\"width\":200,\"height\":64},{\"id\":15,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/acme-media.svg\",\"alt\":\"Acme Media\",\"width\":200,\"height\":64}]",
+            "logos": "[{\"id\":10,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-freight.svg\",\"alt\":\"Acme Freight\",\"width\":200,\"height\":64},{\"id\":11,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-health.svg\",\"alt\":\"Acme Health\",\"width\":200,\"height\":64},{\"id\":12,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-bank.svg\",\"alt\":\"Acme Bank\",\"width\":200,\"height\":64},{\"id\":13,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-energy.svg\",\"alt\":\"Acme Energy\",\"width\":200,\"height\":64},{\"id\":14,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-retail.svg\",\"alt\":\"Acme Retail\",\"width\":200,\"height\":64},{\"id\":15,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-media.svg\",\"alt\":\"Acme Media\",\"width\":200,\"height\":64}]",
             "marquee": true
           }
         },
@@ -111,7 +111,7 @@
             "name": "Jordan Rivera",
             "role": "Head of Platform",
             "company": "Acme Freight (fictional)",
-            "avatar": "{\"id\":16,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/avatar-jordan-rivera.svg\",\"alt\":\"\",\"width\":96,\"height\":96}"
+            "avatar": "{\"id\":16,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/avatar-jordan-rivera.svg\",\"alt\":\"\",\"width\":96,\"height\":96}"
           }
         },
         {
@@ -453,7 +453,7 @@
           "parentClientId": null,
           "attributes": {
             "anchor": null,
-            "media": "{\"kind\":\"image\",\"id\":17,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/architecture.svg\",\"alt\":\"Diagram: code flows from a Git repository through Acme Cloud build, deploy, and observe stages\",\"width\":1600,\"height\":900}",
+            "media": "{\"kind\":\"image\",\"id\":17,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/architecture.svg\",\"alt\":\"Diagram: code flows from a Git repository through Acme Cloud build, deploy, and observe stages\",\"width\":1600,\"height\":900}",
             "caption": "Every commit runs through the same build, deploy, and observe stages."
           }
         },
@@ -464,7 +464,7 @@
           "parentClientId": null,
           "attributes": {
             "anchor": null,
-            "media": "{\"kind\":\"video\",\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/product-tour.mp4\",\"title\":\"Acme Cloud product tour (sample video)\",\"width\":1280,\"height\":720,\"poster\":{\"id\":19,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/video-poster.svg\",\"alt\":\"\",\"width\":1280,\"height\":720},\"captions\":[{\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/product-tour.en_.vtt\",\"srcLang\":\"en\",\"label\":\"English\"}]}",
+            "media": "{\"kind\":\"video\",\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/product-tour.mp4\",\"title\":\"Acme Cloud product tour (sample video)\",\"width\":1280,\"height\":720,\"poster\":{\"id\":19,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/video-poster.svg\",\"alt\":\"\",\"width\":1280,\"height\":720},\"captions\":[{\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/product-tour.en_.vtt\",\"srcLang\":\"en\",\"label\":\"English\"}]}",
             "caption": "A short sample video with captions."
           }
         },
@@ -475,7 +475,7 @@
           "parentClientId": null,
           "attributes": {
             "anchor": null,
-            "media": "{\"kind\":\"lottie\",\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/pulse.json\",\"label\":\"Animated rings pulse outward from the Acme Cloud mark\",\"loop\":true,\"autoplay\":true,\"poster\":{\"id\":22,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/pulse-poster.svg\",\"alt\":\"\",\"width\":512,\"height\":512}}",
+            "media": "{\"kind\":\"lottie\",\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/pulse.json\",\"label\":\"Animated rings pulse outward from the Acme Cloud mark\",\"loop\":true,\"autoplay\":true,\"poster\":{\"id\":22,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/pulse-poster.svg\",\"alt\":\"\",\"width\":512,\"height\":512}}",
             "caption": "Lottie animation with a pause control and a static fallback for reduced motion."
           }
         },
@@ -892,7 +892,7 @@
             "subheading": "Acme Cloud gives platform teams one workflow for deploys, monitoring, and access control, so product teams can ship without waiting on tickets.",
             "primaryCta": "{\"label\":\"Start free trial\",\"href\":\"\\/signup\"}",
             "secondaryCta": "{\"label\":\"Book a demo\",\"href\":\"\\/demo\"}",
-            "media": "{\"kind\":\"image\",\"id\":9,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/hero-dashboard.svg\",\"alt\":\"Acme Cloud dashboard showing service health, deploy activity, and monthly spend\",\"width\":1200,\"height\":900}",
+            "media": "{\"kind\":\"image\",\"id\":9,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/hero-dashboard.svg\",\"alt\":\"Acme Cloud dashboard showing service health, deploy activity, and monthly spend\",\"width\":1200,\"height\":900}",
             "variant": "split"
           }
         },
@@ -904,7 +904,7 @@
           "attributes": {
             "anchor": null,
             "heading": "Trusted by teams at these fictional companies",
-            "logos": "[{\"id\":10,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/acme-freight.svg\",\"alt\":\"Acme Freight\",\"width\":200,\"height\":64},{\"id\":11,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/acme-health.svg\",\"alt\":\"Acme Health\",\"width\":200,\"height\":64},{\"id\":12,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/acme-bank.svg\",\"alt\":\"Acme Bank\",\"width\":200,\"height\":64},{\"id\":13,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/acme-energy.svg\",\"alt\":\"Acme Energy\",\"width\":200,\"height\":64},{\"id\":14,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/acme-retail.svg\",\"alt\":\"Acme Retail\",\"width\":200,\"height\":64},{\"id\":15,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/acme-media.svg\",\"alt\":\"Acme Media\",\"width\":200,\"height\":64}]",
+            "logos": "[{\"id\":10,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-freight.svg\",\"alt\":\"Acme Freight\",\"width\":200,\"height\":64},{\"id\":11,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-health.svg\",\"alt\":\"Acme Health\",\"width\":200,\"height\":64},{\"id\":12,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-bank.svg\",\"alt\":\"Acme Bank\",\"width\":200,\"height\":64},{\"id\":13,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-energy.svg\",\"alt\":\"Acme Energy\",\"width\":200,\"height\":64},{\"id\":14,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-retail.svg\",\"alt\":\"Acme Retail\",\"width\":200,\"height\":64},{\"id\":15,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-media.svg\",\"alt\":\"Acme Media\",\"width\":200,\"height\":64}]",
             "marquee": true
           }
         },
@@ -943,7 +943,7 @@
             "name": "Jordan Rivera",
             "role": "Head of Platform",
             "company": "Acme Freight (fictional)",
-            "avatar": "{\"id\":16,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/avatar-jordan-rivera.svg\",\"alt\":\"\",\"width\":96,\"height\":96}"
+            "avatar": "{\"id\":16,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/avatar-jordan-rivera.svg\",\"alt\":\"\",\"width\":96,\"height\":96}"
           }
         },
         {
@@ -1036,7 +1036,7 @@
             "subheading": "Acme Cloud gives platform teams one workflow for deploys, monitoring, and access control, so product teams can ship without waiting on tickets.",
             "primaryCta": "{\"label\":\"Start free trial\",\"href\":\"\\/signup\"}",
             "secondaryCta": "{\"label\":\"Book a demo\",\"href\":\"\\/demo\"}",
-            "media": "{\"kind\":\"image\",\"id\":9,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/hero-dashboard.svg\",\"alt\":\"Acme Cloud dashboard showing service health, deploy activity, and monthly spend\",\"width\":1200,\"height\":900}",
+            "media": "{\"kind\":\"image\",\"id\":9,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/hero-dashboard.svg\",\"alt\":\"Acme Cloud dashboard showing service health, deploy activity, and monthly spend\",\"width\":1200,\"height\":900}",
             "variant": "split"
           }
         },
@@ -1048,7 +1048,7 @@
           "attributes": {
             "anchor": null,
             "heading": "Trusted by teams at these fictional companies",
-            "logos": "[{\"id\":10,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/acme-freight.svg\",\"alt\":\"Acme Freight\",\"width\":200,\"height\":64},{\"id\":11,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/acme-health.svg\",\"alt\":\"Acme Health\",\"width\":200,\"height\":64},{\"id\":12,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/acme-bank.svg\",\"alt\":\"Acme Bank\",\"width\":200,\"height\":64},{\"id\":13,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/acme-energy.svg\",\"alt\":\"Acme Energy\",\"width\":200,\"height\":64},{\"id\":14,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/acme-retail.svg\",\"alt\":\"Acme Retail\",\"width\":200,\"height\":64},{\"id\":15,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/acme-media.svg\",\"alt\":\"Acme Media\",\"width\":200,\"height\":64}]",
+            "logos": "[{\"id\":10,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-freight.svg\",\"alt\":\"Acme Freight\",\"width\":200,\"height\":64},{\"id\":11,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-health.svg\",\"alt\":\"Acme Health\",\"width\":200,\"height\":64},{\"id\":12,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-bank.svg\",\"alt\":\"Acme Bank\",\"width\":200,\"height\":64},{\"id\":13,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-energy.svg\",\"alt\":\"Acme Energy\",\"width\":200,\"height\":64},{\"id\":14,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-retail.svg\",\"alt\":\"Acme Retail\",\"width\":200,\"height\":64},{\"id\":15,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-media.svg\",\"alt\":\"Acme Media\",\"width\":200,\"height\":64}]",
             "marquee": true
           }
         },
@@ -1087,7 +1087,7 @@
             "name": "Jordan Rivera",
             "role": "Head of Platform",
             "company": "Acme Freight (fictional)",
-            "avatar": "{\"id\":16,\"src\":\"http:\\/\\/localhost:8888\\/wp-content\\/uploads\\/2026\\/12\\/avatar-jordan-rivera.svg\",\"alt\":\"\",\"width\":96,\"height\":96}"
+            "avatar": "{\"id\":16,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/avatar-jordan-rivera.svg\",\"alt\":\"\",\"width\":96,\"height\":96}"
           }
         },
         {
