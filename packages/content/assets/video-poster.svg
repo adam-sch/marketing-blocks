@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#3D4541"/>
+  <circle cx="640" cy="320" r="96" fill="#4E6658"/>
+  <path d="M612 272 L700 320 L612 368 Z" fill="#fff"/>
+  <text x="640" y="520" text-anchor="middle" font-family="Outfit, Inter, system-ui, sans-serif" font-size="48" font-weight="600" fill="#fff">Acme Cloud product tour</text>
+  <text x="640" y="572" text-anchor="middle" font-family="Outfit, Inter, system-ui, sans-serif" font-size="26" fill="#E8EEEA">Sample video</text>
+</svg>

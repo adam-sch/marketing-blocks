@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 64" width="200" height="64">
+  <rect x="8" y="18" width="28" height="28" rx="4" fill="#3D4541"/><rect x="14" y="24" width="16" height="16" rx="2" fill="#fff"/>
+  <text x="48" y="41" font-family="Outfit, Inter, system-ui, sans-serif" font-size="22" font-weight="700" fill="#3D4541">Acme <tspan font-weight="400">Freight</tspan></text>
+</svg>

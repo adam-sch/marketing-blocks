@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#3D4541"/>
+  <circle cx="540" cy="60" r="140" fill="#fff" opacity=".08"/>
+  <circle cx="560" cy="320" r="90" fill="#D9772B" opacity=".9"/>
+  <rect x="48" y="48" width="64" height="8" rx="4" fill="#D9772B"/>
+  <text x="48" y="120" font-family="Outfit, Inter, system-ui, sans-serif" font-size="40" font-weight="600" fill="#fff">Report</text>
+  <text x="48" y="304" font-family="Outfit, Inter, system-ui, sans-serif" font-size="22" fill="#E8EEEA">Acme Cloud sample</text>
+</svg>
