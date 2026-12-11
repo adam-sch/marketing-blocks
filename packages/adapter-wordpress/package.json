@@ -1,0 +1,36 @@
+{
+  "name": "@marketing-blocks/adapter-wordpress",
+  "version": "0.0.0",
+  "private": true,
+  "description": "ContentAdapter for headless WordPress: WPGraphQL queries and mappers to the normalized content model.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "@marketing-blocks/source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "pnpm clean && tsc -p tsconfig.build.json",
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\"",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "record": "pnpm build && node scripts/record-fixtures.ts"
+  },
+  "dependencies": {
+    "@marketing-blocks/content": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}
