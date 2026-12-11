@@ -22,3 +22,4 @@ export {
   resourcesQuery,
   siteSettingsQuery,
 } from './queries.js';
+export { fieldName, STEGA_TEXT_FIELDS, stegaFilter } from './stega.js';
