@@ -1,0 +1,57 @@
+/*
+ * Design tokens and sources for the block library.
+ *
+ * Import after Tailwind in the app's stylesheet:
+ *
+ *   @import "tailwindcss";
+ *   @import "@marketing-blocks/blocks/styles.css";
+ *
+ * Fonts come from the app. Set --mb-font-display, --mb-font-heading, and
+ * --mb-font-body (next/font's `variable` option does this); otherwise the
+ * stacks below fall back to locally installed fonts.
+ */
+
+@source "./";
+@source not "./**/*.stories.tsx";
+@source not "./**/*.test.tsx";
+
+@theme {
+  /* Brand colors. Contrast on white: accent 6.2:1, heading 9.9:1, ink 15.9:1, muted 7.5:1. */
+  --color-accent: #4e6658;
+  --color-accent-strong: #3f5449;
+  /* Highlight is 3.2:1 on white: use it for large shapes, borders, and badges with ink text, never for body text. */
+  --color-highlight: #d9772b;
+  --color-band: #e8eeea;
+  --color-rule: #d5dbd7;
+  --color-heading: #3d4541;
+  --color-ink: #222222;
+  --color-muted: #555555;
+
+  --animate-marquee: marquee 40s linear infinite;
+
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+@theme inline {
+  --font-display: var(
+    --mb-font-display,
+    "Outfit Variable",
+    "Outfit",
+    ui-sans-serif,
+    system-ui,
+    sans-serif
+  );
+  --font-heading: var(
+    --mb-font-heading,
+    "Inter Variable",
+    "Inter",
+    ui-sans-serif,
+    system-ui,
+    sans-serif
+  );
+  --font-body: var(--mb-font-body, "Lato", ui-sans-serif, system-ui, sans-serif);
+}
