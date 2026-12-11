@@ -17,6 +17,14 @@ interface Props {
   params: Promise<{ slug?: string[] }>;
 }
 
+/*
+ * Published pages prerender in full from generateStaticParams. There is no
+ * useful static shell for an unknown slug, so render those before
+ * responding instead. Without this, regenerating the route after a
+ * revalidation tries to build a shell with unknown params and fails.
+ */
+export const instant = false;
+
 export async function generateStaticParams() {
   const slugs = await getAllPageSlugs();
   return slugs.map((slug) => ({ slug: slug === '' ? [] : slug.split('/') }));
