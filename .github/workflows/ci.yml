@@ -33,6 +33,9 @@ jobs:
       - name: Lint and format
         run: pnpm exec biome ci .
 
+      - name: Lint PHP
+        run: find cms/wordpress -name '*.php' -not -path '*/node_modules/*' -print0 | xargs -0 -n1 php -l
+
       # The web app reads each package's built output, so build before typechecking.
       - name: Build
         run: pnpm build

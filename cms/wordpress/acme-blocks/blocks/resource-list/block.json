@@ -1,0 +1,40 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "acme/resource-list",
+  "title": "Resource list",
+  "category": "acme",
+  "icon": "book-alt",
+  "description": "Resources with type and topic filters, search, and pagination.",
+  "textdomain": "acme-blocks",
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "className": false,
+    "customClassName": false
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "intro": {
+      "type": "string"
+    },
+    "filterTypes": {
+      "type": "array",
+      "default": []
+    },
+    "filterTopics": {
+      "type": "array",
+      "default": []
+    },
+    "showSearch": {
+      "type": "boolean",
+      "default": true
+    },
+    "pageSize": {
+      "type": "number",
+      "default": 9
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "acme/pricing",
+  "title": "Pricing",
+  "category": "acme",
+  "icon": "money-alt",
+  "description": "Pricing tiers with a monthly and annual toggle.",
+  "textdomain": "acme-blocks",
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "className": false,
+    "customClassName": false
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "intro": {
+      "type": "string"
+    },
+    "currency": {
+      "type": "string",
+      "default": "USD"
+    },
+    "defaultPeriod": {
+      "type": "string",
+      "enum": ["monthly", "annual"],
+      "default": "annual"
+    },
+    "annualNote": {
+      "type": "string"
+    },
+    "tiers": {
+      "type": "array",
+      "default": []
+    }
+  }
+}

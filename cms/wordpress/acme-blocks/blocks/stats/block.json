@@ -1,0 +1,25 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "acme/stats",
+  "title": "Stats",
+  "category": "acme",
+  "icon": "chart-bar",
+  "description": "Up to six headline numbers.",
+  "textdomain": "acme-blocks",
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "className": false,
+    "customClassName": false
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "items": {
+      "type": "array",
+      "default": []
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "acme/faq",
+  "title": "FAQ",
+  "category": "acme",
+  "icon": "editor-help",
+  "description": "Questions and answers. Each answer is rich text.",
+  "textdomain": "acme-blocks",
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "className": false,
+    "customClassName": false
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    }
+  }
+}

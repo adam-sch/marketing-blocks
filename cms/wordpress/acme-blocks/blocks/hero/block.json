@@ -1,0 +1,41 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "acme/hero",
+  "title": "Hero",
+  "category": "acme",
+  "icon": "cover-image",
+  "description": "The page's opening section: heading, call to action, and media.",
+  "textdomain": "acme-blocks",
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "className": false,
+    "customClassName": false
+  },
+  "attributes": {
+    "eyebrow": {
+      "type": "string"
+    },
+    "heading": {
+      "type": "string"
+    },
+    "subheading": {
+      "type": "string"
+    },
+    "primaryCta": {
+      "type": "object"
+    },
+    "secondaryCta": {
+      "type": "object"
+    },
+    "media": {
+      "type": "object"
+    },
+    "variant": {
+      "type": "string",
+      "enum": ["split", "centered"],
+      "default": "split"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/wp-env.json",
+  "core": "WordPress/WordPress#7.2",
+  "phpVersion": "8.3",
+  "plugins": [
+    "https://downloads.wordpress.org/plugin/wp-graphql.2.30.0.zip",
+    "https://github.com/wpengine/wp-graphql-content-blocks/releases/download/v4.8.9/wp-graphql-content-blocks.zip",
+    "https://downloads.wordpress.org/plugin/advanced-custom-fields.6.8.13.zip",
+    "https://downloads.wordpress.org/plugin/wpgraphql-acf.3.3.0.zip",
+    "./acme-blocks"
+  ],
+  "port": 8888,
+  "config": {
+    "WP_DEBUG": true,
+    "SCRIPT_DEBUG": false,
+    "GRAPHQL_DEBUG": true,
+    "WP_ENVIRONMENT_TYPE": "local"
+  },
+  "testsEnvironment": false,
+  "mappings": {
+    "wp-content/acme-seed": "./seed",
+    "wp-content/acme-fixtures": "../../packages/content/assets"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "acme/faq-item",
+  "title": "FAQ item",
+  "category": "acme",
+  "icon": "editor-help",
+  "description": "One question and its answer.",
+  "textdomain": "acme-blocks",
+  "supports": {
+    "anchor": false,
+    "html": false,
+    "className": false,
+    "customClassName": false
+  },
+  "attributes": {
+    "question": {
+      "type": "string"
+    }
+  },
+  "parent": ["acme/faq"]
+}

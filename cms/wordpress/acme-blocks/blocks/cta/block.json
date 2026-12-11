@@ -1,0 +1,33 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "acme/cta",
+  "title": "Call to action",
+  "category": "acme",
+  "icon": "megaphone",
+  "description": "A heading, a line of text, and one or two buttons.",
+  "textdomain": "acme-blocks",
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "className": false,
+    "customClassName": false
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "text": {
+      "type": "string"
+    },
+    "buttons": {
+      "type": "array",
+      "default": []
+    },
+    "background": {
+      "type": "string",
+      "enum": ["plain", "band", "accent"],
+      "default": "band"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "acme/media",
+  "title": "Media",
+  "category": "acme",
+  "icon": "format-video",
+  "description": "An image, video, or Lottie animation with a caption.",
+  "textdomain": "acme-blocks",
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "className": false,
+    "customClassName": false
+  },
+  "attributes": {
+    "media": {
+      "type": "object"
+    },
+    "caption": {
+      "type": "string"
+    }
+  }
+}
