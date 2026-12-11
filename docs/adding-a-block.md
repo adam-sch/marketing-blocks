@@ -32,10 +32,14 @@ A block touches every layer, from the content model to each CMS. Work through th
 - [ ] Add a case to `mapBlock` in `packages/adapter-sanity/src/mappers/blocks.ts`.
 - [ ] Add the block to the test dataset in `packages/adapter-sanity/src/__fixtures__/dataset.ts` and assert on its mapped output.
 
-## WordPress (Phase 3)
+## WordPress
 
-- [ ] Add a `block.json` block to the `acme-blocks` plugin, with attributes that match the normalized fields one-to-one.
-- [ ] Map it in the WordPress adapter, and add mapper tests with recorded WPGraphQL fixtures.
+- [ ] Add `cms/wordpress/acme-blocks/blocks/<name>/block.json` with attributes that match the normalized fields one-to-one ([ADR 004](adr/004-wordpress-blocks-native-attributes.md)). Use `object` or `array` attributes for nested fields, and add `"anchor": true` under `supports` if the block takes an anchor.
+- [ ] Add its editor fields to `cms/wordpress/acme-blocks/src/blocks.js`. If it holds rich text or child blocks, give it `innerBlocks` there instead of fields.
+- [ ] Add the block's case to `Converter.block` in `cms/wordpress/seed/to-wordpress.ts`, so the seed can write it.
+- [ ] Add an `... on Acme<Name> { attributes { … } }` fragment to `blockFields` in `packages/adapter-wordpress/src/queries.ts`.
+- [ ] Add a case to `mapAcmeBlock` in `packages/adapter-wordpress/src/mappers/blocks.ts`, and a unit test for anything beyond copying attributes.
+- [ ] Add the block to the kitchen-sink page, then reseed WordPress and re-record the fixtures (see the adapter's [README](../packages/adapter-wordpress/README.md#tests)). The round-trip test fails until the mapped block deep-equals the sample content.
 
 ## Contract
 
