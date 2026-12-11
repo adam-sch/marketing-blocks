@@ -23,11 +23,14 @@ A block touches every layer, from the content model to each CMS. Work through th
 - [ ] Add a play function for any interaction. Every story already runs axe in CI.
 - [ ] Add unit tests for any pure helpers and for server-rendered output that must work without JavaScript.
 
-## Sanity (Phase 2)
+## Sanity
 
-- [ ] Add an object type to the `page.blocks` array in the Studio schema.
-- [ ] Add a GROQ projection fragment and include it in the page query.
-- [ ] Map the result in the Sanity adapter, and add mapper tests with recorded fixtures.
+- [ ] Add `cms/sanity/src/schema-types/blocks/<name>.ts` with `defineBlock`, and add it to `blockSchemaTypes` in `blocks/index.ts`. The page's `blocks` array picks it up from there.
+- [ ] Run `pnpm --filter @marketing-blocks/sanity-studio schema:extract`.
+- [ ] Add a `_type == "<name>Block" => { … }` projection to `blocks` in `packages/adapter-sanity/src/queries.ts`.
+- [ ] Run `pnpm --filter @marketing-blocks/sanity-studio typegen`. Until the next step, the `never` check in `mapBlock` fails typecheck.
+- [ ] Add a case to `mapBlock` in `packages/adapter-sanity/src/mappers/blocks.ts`.
+- [ ] Add the block to the test dataset in `packages/adapter-sanity/src/__fixtures__/dataset.ts` and assert on its mapped output.
 
 ## WordPress (Phase 3)
 
