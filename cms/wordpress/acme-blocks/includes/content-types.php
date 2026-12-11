@@ -62,6 +62,8 @@ function acme_blocks_register_content_types(): void {
 				'show_in_rest'        => true,
 				'show_admin_column'   => true,
 				'hierarchical'        => true,
+				// Keep the order terms were assigned in, like the content model's term lists.
+				'sort'                => true,
 				'show_in_graphql'     => true,
 				'graphql_single_name' => $args['graphql'][0],
 				'graphql_plural_name' => $args['graphql'][1],
