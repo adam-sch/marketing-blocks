@@ -195,22 +195,29 @@ const blockFields = /* GraphQL */ `
 /**
  * A page by URI, such as `/` or `/solutions/security/`. Also returns the
  * resource terms, so the resource list block can label its filters.
+ *
+ * With `asPreview`, WPGraphQL returns the latest autosave or revision, whose
+ * URI is the preview link and which carries no post meta. So the page's
+ * address and SEO fields come from `route`, the page itself, and only the
+ * title and blocks come from `page`.
  */
 export const pageQuery = /* GraphQL */ `
   query AcmePage($uri: ID!, $asPreview: Boolean) {
-    page(id: $uri, idType: URI, asPreview: $asPreview) {
+    route: page(id: $uri, idType: URI) {
       databaseId
       uri
       isFrontPage
-      rawTitle
       acmeSeo {
         ...AcmeSeoFields
       }
+    }
+    page(id: $uri, idType: URI, asPreview: $asPreview) {
+      rawTitle
       editorBlocks(flat: true) {
         ...AcmeEditorBlock
       }
     }
-    acmeResourceTypes(first: 100) {
+  acmeResourceTypes(first: 100) {
       nodes {
         slug
         name
@@ -325,4 +332,14 @@ export const resourcesQuery = /* GraphQL */ `
     }
   }
   ${mediaItemFields}
+`;
+
+/** A page's URI by database id, including unpublished pages when signed in. Used to start a preview. */
+export const pagePathQuery = /* GraphQL */ `
+  query AcmePagePath($id: ID!) {
+    page(id: $id, idType: DATABASE_ID) {
+      uri
+      isFrontPage
+    }
+  }
 `;

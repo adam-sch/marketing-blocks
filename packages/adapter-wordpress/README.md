@@ -48,7 +48,7 @@ The adapter doesn't fetch on its own. It calls a `WordPressFetch` function with 
 - `createReplayFetch` answers from recorded responses. The tests use it.
 - An app can wrap either one to add caching. Every request carries the `wordpress` tag, plus one for its kind, such as `wordpress:page`.
 
-Preview reads the latest autosave or revision of a published page (`asPreview`). A page that has never been published has no URI yet, so it can't be previewed by path.
+Preview reads the latest autosave or revision of a published page (`asPreview`). A revision has no post meta, and its URI is the preview link, so the page query reads the address and SEO fields from the published page and only the title and blocks from the revision. `getPagePath` turns a page id from WordPress's preview link into the site path to open. A page that has never been published has no URI yet, so it can't be previewed by path.
 
 ## Search
 

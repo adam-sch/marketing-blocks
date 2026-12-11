@@ -21,7 +21,9 @@ export { mapResource, mapResourceResults } from './mappers/resources.js';
 export { mapRichText } from './mappers/rich-text.js';
 export { buildMenuTree, mapRedirects, mapSiteSettings, menuHref } from './mappers/site.js';
 export { buildBlockTree } from './mappers/tree.js';
+export { getPagePath } from './preview.js';
 export {
+  pagePathQuery,
   pageQuery,
   pageUrisQuery,
   redirectsQuery,

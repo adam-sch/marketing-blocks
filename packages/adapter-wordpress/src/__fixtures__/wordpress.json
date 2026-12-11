@@ -22,18 +22,20 @@
     }
   },
   "AcmePage {\"uri\":\"/kitchen-sink/\",\"asPreview\":false}": {
-    "page": {
+    "route": {
       "databaseId": 49,
       "uri": "/kitchen-sink/",
       "isFrontPage": false,
-      "rawTitle": "Kitchen sink",
       "acmeSeo": {
         "title": "Every block | Acme Cloud",
         "description": null,
         "canonicalUrl": null,
         "noIndex": true,
         "ogImage": null
-      },
+      }
+    },
+    "page": {
+      "rawTitle": "Kitchen sink",
       "editorBlocks": [
         {
           "__typename": "AcmeHero",
@@ -544,18 +546,20 @@
     }
   },
   "AcmePage {\"uri\":\"/resources/\",\"asPreview\":false}": {
-    "page": {
+    "route": {
       "databaseId": 48,
       "uri": "/resources/",
       "isFrontPage": false,
-      "rawTitle": "Resources",
       "acmeSeo": {
         "title": "Resources | Acme Cloud",
         "description": null,
         "canonicalUrl": null,
         "noIndex": false,
         "ogImage": null
-      },
+      }
+    },
+    "page": {
+      "rawTitle": "Resources",
       "editorBlocks": [
         {
           "__typename": "AcmeHero",
@@ -640,18 +644,20 @@
     }
   },
   "AcmePage {\"uri\":\"/pricing/\",\"asPreview\":false}": {
-    "page": {
+    "route": {
       "databaseId": 47,
       "uri": "/pricing/",
       "isFrontPage": false,
-      "rawTitle": "Pricing",
       "acmeSeo": {
         "title": "Pricing | Acme Cloud",
         "description": null,
         "canonicalUrl": null,
         "noIndex": false,
         "ogImage": null
-      },
+      }
+    },
+    "page": {
+      "rawTitle": "Pricing",
       "editorBlocks": [
         {
           "__typename": "AcmeHero",
@@ -867,18 +873,20 @@
     }
   },
   "AcmePage {\"uri\":\"/\",\"asPreview\":false}": {
-    "page": {
+    "route": {
       "databaseId": 46,
       "uri": "/",
       "isFrontPage": true,
-      "rawTitle": "Home",
       "acmeSeo": {
         "title": "Acme Cloud: one platform for deploys, observability, and access",
         "description": "Give product teams a paved road to production. Sample site.",
         "canonicalUrl": null,
         "noIndex": false,
         "ogImage": null
-      },
+      }
+    },
+    "page": {
+      "rawTitle": "Home",
       "editorBlocks": [
         {
           "__typename": "AcmeHero",
@@ -1011,18 +1019,20 @@
     }
   },
   "AcmePage {\"uri\":\"/home/\",\"asPreview\":false}": {
-    "page": {
+    "route": {
       "databaseId": 46,
       "uri": "/",
       "isFrontPage": true,
-      "rawTitle": "Home",
       "acmeSeo": {
         "title": "Acme Cloud: one platform for deploys, observability, and access",
         "description": "Give product teams a paved road to production. Sample site.",
         "canonicalUrl": null,
         "noIndex": false,
         "ogImage": null
-      },
+      }
+    },
+    "page": {
+      "rawTitle": "Home",
       "editorBlocks": [
         {
           "__typename": "AcmeHero",
@@ -1155,6 +1165,7 @@
     }
   },
   "AcmePage {\"uri\":\"/missing/\",\"asPreview\":false}": {
+    "route": null,
     "page": null,
     "acmeResourceTypes": {
       "nodes": [
@@ -1224,15 +1235,15 @@
     "primary": {
       "nodes": [
         {
-          "id": "cG9zdDo4Mw==",
-          "parentId": "cG9zdDo4Mg==",
+          "id": "cG9zdDoxMDA=",
+          "parentId": "cG9zdDo5OQ==",
           "order": 1,
           "label": "Deploys",
           "url": "/platform/deploys",
           "description": "Golden-path releases"
         },
         {
-          "id": "cG9zdDo4Mg==",
+          "id": "cG9zdDo5OQ==",
           "parentId": null,
           "order": 1,
           "label": "Platform",
@@ -1240,7 +1251,7 @@
           "description": null
         },
         {
-          "id": "cG9zdDo4Ng==",
+          "id": "cG9zdDoxMDM=",
           "parentId": null,
           "order": 2,
           "label": "Pricing",
@@ -1248,15 +1259,15 @@
           "description": null
         },
         {
-          "id": "cG9zdDo4NA==",
-          "parentId": "cG9zdDo4Mg==",
+          "id": "cG9zdDoxMDE=",
+          "parentId": "cG9zdDo5OQ==",
           "order": 2,
           "label": "Observability",
           "url": "/platform/observability",
           "description": "Logs, metrics, and traces"
         },
         {
-          "id": "cG9zdDo4Nw==",
+          "id": "cG9zdDoxMDQ=",
           "parentId": null,
           "order": 3,
           "label": "Resources",
@@ -1264,8 +1275,8 @@
           "description": null
         },
         {
-          "id": "cG9zdDo4NQ==",
-          "parentId": "cG9zdDo4Mg==",
+          "id": "cG9zdDoxMDI=",
+          "parentId": "cG9zdDo5OQ==",
           "order": 3,
           "label": "Security",
           "url": "/security",
@@ -1276,7 +1287,7 @@
     "cta": {
       "nodes": [
         {
-          "id": "cG9zdDo4OA==",
+          "id": "cG9zdDoxMDU=",
           "parentId": null,
           "order": 1,
           "label": "Start free trial",
@@ -1288,23 +1299,23 @@
     "footer": {
       "nodes": [
         {
-          "id": "cG9zdDo5NA==",
-          "parentId": "cG9zdDo5Mw==",
+          "id": "cG9zdDoxMTE=",
+          "parentId": "cG9zdDoxMTA=",
           "order": 1,
           "label": "Resources",
           "url": "/resources",
           "description": null
         },
         {
-          "id": "cG9zdDo5MA==",
-          "parentId": "cG9zdDo4OQ==",
+          "id": "cG9zdDoxMDc=",
+          "parentId": "cG9zdDoxMDY=",
           "order": 1,
           "label": "Platform",
           "url": "/platform",
           "description": null
         },
         {
-          "id": "cG9zdDo4OQ==",
+          "id": "cG9zdDoxMDY=",
           "parentId": null,
           "order": 1,
           "label": "Product",
@@ -1312,15 +1323,15 @@
           "description": null
         },
         {
-          "id": "cG9zdDo5NQ==",
-          "parentId": "cG9zdDo5Mw==",
+          "id": "cG9zdDoxMTI=",
+          "parentId": "cG9zdDoxMTA=",
           "order": 2,
           "label": "Docs",
           "url": "/docs",
           "description": null
         },
         {
-          "id": "cG9zdDo5Mw==",
+          "id": "cG9zdDoxMTA=",
           "parentId": null,
           "order": 2,
           "label": "Learn",
@@ -1328,16 +1339,16 @@
           "description": null
         },
         {
-          "id": "cG9zdDo5MQ==",
-          "parentId": "cG9zdDo4OQ==",
+          "id": "cG9zdDoxMDg=",
+          "parentId": "cG9zdDoxMDY=",
           "order": 2,
           "label": "Pricing",
           "url": "/pricing",
           "description": null
         },
         {
-          "id": "cG9zdDo5Mg==",
-          "parentId": "cG9zdDo4OQ==",
+          "id": "cG9zdDoxMDk=",
+          "parentId": "cG9zdDoxMDY=",
           "order": 3,
           "label": "Security",
           "url": "/security",

@@ -29,19 +29,19 @@ function termMap(nodes: readonly WpTerm[] | undefined) {
  * the front page lives at `''` only, like the other adapters.
  */
 export function mapPage(result: PageQueryResult, slug: string): Draft<Page> | null {
-  const page = result.page;
-  if (!page) return null;
-  const isHome = page.isFrontPage === true || page.uri === '/';
+  const { route, page } = result;
+  if (!route || !page) return null;
+  const isHome = route.isFrontPage === true || route.uri === '/';
   if (isHome !== (slug === '')) return null;
   const terms: TermLookup = {
     types: termMap(result.acmeResourceTypes?.nodes),
     topics: termMap(result.acmeTopics?.nodes),
   };
   return {
-    id: String(page.databaseId),
-    slug: isHome ? '' : uriToSlug(page.uri ?? ''),
+    id: String(route.databaseId),
+    slug: isHome ? '' : uriToSlug(route.uri ?? ''),
     title: opt(page.rawTitle),
-    seo: mapSeo(page.acmeSeo),
+    seo: mapSeo(route.acmeSeo),
     blocks: mapBlocks(buildBlockTree(page.editorBlocks), terms),
   };
 }
