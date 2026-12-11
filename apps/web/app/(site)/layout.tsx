@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import { draftMode } from 'next/headers';
-import { VisualEditing } from 'next-sanity/visual-editing';
 import { type ReactNode, Suspense } from 'react';
 import { DraftModeBanner } from '@/components/draft-mode-banner';
+import { LazySanityDraftTools } from '@/components/lazy-sanity-draft-tools';
 import { SiteChrome } from '@/components/site-chrome';
 import { getSiteSettings } from '@/lib/content';
 import './globals.css';
@@ -20,14 +20,7 @@ export async function generateMetadata(): Promise<Metadata> {
 /** Preview tools, rendered only in draft mode. */
 async function DraftModeTools() {
   if (!(await draftMode()).isEnabled) return null;
-  const sanity = process.env.CMS === 'sanity';
-  return (
-    <>
-      <DraftModeBanner presentation={sanity} />
-      {/* Click-to-edit overlays for the Sanity Presentation tool. */}
-      {sanity && <VisualEditing />}
-    </>
-  );
+  return process.env.CMS === 'sanity' ? <LazySanityDraftTools /> : <DraftModeBanner />;
 }
 
 export default function SiteLayout({ children }: { children: ReactNode }) {
