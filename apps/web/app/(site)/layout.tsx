@@ -20,10 +20,12 @@ export async function generateMetadata(): Promise<Metadata> {
 /** Preview tools, rendered only in draft mode. */
 async function DraftModeTools() {
   if (!(await draftMode()).isEnabled) return null;
+  const sanity = process.env.CMS === 'sanity';
   return (
     <>
-      <DraftModeBanner />
-      <VisualEditing />
+      <DraftModeBanner presentation={sanity} />
+      {/* Click-to-edit overlays for the Sanity Presentation tool. */}
+      {sanity && <VisualEditing />}
     </>
   );
 }

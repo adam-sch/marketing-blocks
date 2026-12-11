@@ -2,10 +2,11 @@ import { type ContentAdapter, createMemoryAdapter } from '@marketing-blocks/cont
 import { acmeContent } from '@marketing-blocks/content/fixtures';
 import { resolveCms } from './cms';
 import { createSanityContentAdapter } from './sanity';
+import { createWordPressContentAdapter } from './wordpress';
 
 export interface AdapterOptions {
   /**
-   * Tag Sanity reads for Next.js caching. Only valid inside a `'use cache'`
+   * Tag CMS reads for Next.js caching. Only valid inside a `'use cache'`
    * scope, so code outside rendering (the proxy) turns it off.
    */
   cacheTags?: boolean;
@@ -13,7 +14,12 @@ export interface AdapterOptions {
 
 /** The content adapter for the CMS chosen with `CMS`. */
 export function createAdapter({ cacheTags = true }: AdapterOptions = {}): ContentAdapter {
-  return resolveCms(process.env.CMS) === 'sanity'
-    ? createSanityContentAdapter({ cacheTags })
-    : createMemoryAdapter(acmeContent);
+  switch (resolveCms(process.env.CMS)) {
+    case 'sanity':
+      return createSanityContentAdapter({ cacheTags });
+    case 'wordpress':
+      return createWordPressContentAdapter({ cacheTags });
+    case 'memory':
+      return createMemoryAdapter(acmeContent);
+  }
 }

@@ -17,6 +17,7 @@
   },
   "dependencies": {
     "@marketing-blocks/adapter-sanity": "workspace:*",
+    "@marketing-blocks/adapter-wordpress": "workspace:*",
     "@marketing-blocks/blocks": "workspace:*",
     "@marketing-blocks/content": "workspace:*",
     "@marketing-blocks/sanity-studio": "workspace:*",
