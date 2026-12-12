@@ -1,6 +1,7 @@
 'use client';
 
-import { type BillingPeriod, billingPeriods } from '@marketing-blocks/content';
+import type { BillingPeriod } from '@marketing-blocks/content';
+import { billingPeriods } from '@marketing-blocks/content/constants';
 import { type ReactNode, useId, useState } from 'react';
 import { cx } from '../../lib/cx.js';
 

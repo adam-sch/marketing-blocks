@@ -1,0 +1,9 @@
+{
+  "routes": {
+    "/": 165,
+    "/pricing": 165,
+    "/resources": 165,
+    "/resources?topic=security": 165,
+    "/kitchen-sink": 165
+  }
+}

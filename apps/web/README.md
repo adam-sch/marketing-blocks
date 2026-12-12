@@ -83,4 +83,6 @@ The `acme-blocks` plugin sends the request itself when pages, resources, redirec
 
 Run `pnpm build` before `test:e2e`; it starts `next start` on port 3200 with the sample content.
 
+JavaScript budgets live in `js-budgets.json`: the compressed JavaScript each route may load on first visit, as the browser receives it. Every route currently loads 152.4 kB, most of it React and the Next.js router, and the budget is 165 kB. Raise a budget only in the pull request that needs it, and say why.
+
 Visual snapshots compare against the baselines in `e2e/visual.spec.ts-snapshots`. Rendering differs slightly between machines, so they run in the official Playwright Docker image, locally and in CI. After an intended visual change, run `pnpm --filter @marketing-blocks/web test:visual:docker --update-snapshots`, look at the new images, and commit them.

@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { billingPeriods, featureIconNames, formProviders } from '../constants.js';
 import {
   anchorSchema,
   ctaSchema,
@@ -7,6 +8,8 @@ import {
   taxonomyTermSchema,
 } from './primitives.js';
 import { richTextSchema } from './rich-text.js';
+
+export { billingPeriods, featureIconNames, formProviders };
 
 /** Fields every block carries, whatever its type. */
 const blockBase = {
@@ -37,20 +40,6 @@ export const logoWallBlockSchema = z.object({
   logos: z.array(imageSchema).min(1),
   marquee: z.boolean(),
 });
-
-/** Icon names the block library knows how to draw. CMS editors pick from this list. */
-export const featureIconNames = [
-  'analytics',
-  'bolt',
-  'cloud',
-  'code',
-  'globe',
-  'lock',
-  'shield',
-  'support',
-  'users',
-  'workflow',
-] as const;
 
 export const featureIconSchema = z.enum(featureIconNames);
 
@@ -94,7 +83,6 @@ export const quoteBlockSchema = z.object({
   avatar: imageSchema.optional(),
 });
 
-export const billingPeriods = ['monthly', 'annual'] as const;
 export const billingPeriodSchema = z.enum(billingPeriods);
 
 /**
@@ -187,8 +175,6 @@ export const mediaBlockSchema = z.object({
   media: mediaSchema,
   caption: optionalText,
 });
-
-export const formProviders = ['hubspot', 'marketo', 'custom'] as const;
 
 export const formEmbedBlockSchema = z.object({
   ...blockBase,

@@ -12,6 +12,11 @@
       "types": "./dist/index.d.ts",
       "default": "./dist/index.js"
     },
+    "./constants": {
+      "@marketing-blocks/source": "./src/constants.ts",
+      "types": "./dist/constants.d.ts",
+      "default": "./dist/constants.js"
+    },
     "./fixtures": {
       "@marketing-blocks/source": "./src/fixtures/index.ts",
       "types": "./dist/fixtures/index.d.ts",
