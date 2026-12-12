@@ -1,4 +1,6 @@
 packages:
+  - apps/*
+  - cms/*
   - packages/*
 
 onlyBuiltDependencies:
