@@ -307,6 +307,30 @@ importers:
         specifier: 5.1.2
         version: 5.1.2(@types/node@22.20.7)(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@31.1.0(@noble/hashes@2.5.0))(vite@8.4.1(@types/node@22.20.7)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.109.0)(terser@5.51.4)(yaml@2.9.1))
 
+  packages/contract:
+    devDependencies:
+      '@marketing-blocks/adapter-sanity':
+        specifier: workspace:*
+        version: link:../adapter-sanity
+      '@marketing-blocks/adapter-wordpress':
+        specifier: workspace:*
+        version: link:../adapter-wordpress
+      '@marketing-blocks/content':
+        specifier: workspace:*
+        version: link:../content
+      '@marketing-blocks/sanity-studio':
+        specifier: workspace:*
+        version: link:../../cms/sanity
+      '@types/node':
+        specifier: ^22.20.7
+        version: 22.20.7
+      typescript:
+        specifier: 7.0.2
+        version: 7.0.2
+      vitest:
+        specifier: 5.1.2
+        version: 5.1.2(@types/node@22.20.7)(@vitest/browser-playwright@5.1.2)(@vitest/ui@5.1.2)(jsdom@31.1.0(@noble/hashes@2.5.0))(vite@8.4.1(@types/node@22.20.7)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.109.0)(terser@5.51.4)(yaml@2.9.1))
+
 packages:
 
   '@algorithm.ts/lcs@4.0.6':

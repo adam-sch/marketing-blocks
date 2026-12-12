@@ -12,6 +12,8 @@
       "types": "./dist/index.d.ts",
       "default": "./dist/index.js"
     },
+    "./fixtures/wordpress.json": "./src/__fixtures__/wordpress.json",
+    "./fixtures/resource-queries.json": "./src/__fixtures__/resource-queries.json",
     "./package.json": "./package.json"
   },
   "files": [
