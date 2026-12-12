@@ -11,14 +11,8 @@ const adapter = createWordPressAdapter({ fetch: replay });
 /** A fetch that serves one page built from `blocks`. */
 function pageFetch(blocks: WpEditorBlock[]): WordPressFetch {
   const result: PageQueryResult = {
-    page: {
-      databaseId: 7,
-      uri: '/test/',
-      isFrontPage: false,
-      rawTitle: 'Test',
-      acmeSeo: null,
-      editorBlocks: blocks,
-    },
+    route: { databaseId: 7, uri: '/test/', isFrontPage: false, acmeSeo: null },
+    page: { rawTitle: 'Test', editorBlocks: blocks },
     acmeResourceTypes: { nodes: [{ slug: 'guide', name: 'Guide' }] },
     acmeTopics: { nodes: [] },
   };

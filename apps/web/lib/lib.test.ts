@@ -21,6 +21,7 @@ describe('resolveCms', () => {
 
   it('accepts known names and rejects others', () => {
     expect(resolveCms('sanity')).toBe('sanity');
+    expect(resolveCms('wordpress')).toBe('wordpress');
     expect(() => resolveCms('contentful')).toThrow('Unknown CMS "contentful"');
   });
 });

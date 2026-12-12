@@ -26,6 +26,9 @@ importers:
       '@marketing-blocks/adapter-sanity':
         specifier: workspace:*
         version: link:../../packages/adapter-sanity
+      '@marketing-blocks/adapter-wordpress':
+        specifier: workspace:*
+        version: link:../../packages/adapter-wordpress
       '@marketing-blocks/blocks':
         specifier: workspace:*
         version: link:../../packages/blocks

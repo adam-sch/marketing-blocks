@@ -33,17 +33,23 @@ export interface WpEditorBlock {
   mediaDetails?: { width: number | null; height: number | null } | null;
 }
 
-export interface WpPage {
+/** The published page: its address and SEO fields. */
+export interface WpPageRoute {
   databaseId: number;
   uri: string | null;
   isFrontPage: boolean | null;
-  rawTitle: string | null;
   acmeSeo: WpSeo | null;
+}
+
+/** The page's content: the published version, or the latest changes in preview. */
+export interface WpPageContent {
+  rawTitle: string | null;
   editorBlocks: WpEditorBlock[] | null;
 }
 
 export interface PageQueryResult {
-  page: WpPage | null;
+  route: WpPageRoute | null;
+  page: WpPageContent | null;
   acmeResourceTypes: { nodes: WpTerm[] } | null;
   acmeTopics: { nodes: WpTerm[] } | null;
 }

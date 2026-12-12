@@ -3,12 +3,13 @@
 import { useIsPresentationTool } from 'next-sanity/hooks';
 
 /**
- * Tells an editor they are looking at drafts, with a way out. Hidden inside
- * the Presentation tool, which has its own controls.
+ * Tells an editor they are looking at drafts, with a way out. With Sanity it
+ * is hidden inside the Presentation tool, which has its own controls; the
+ * check only resolves once `VisualEditing` is mounted, so other CMSs skip it.
  */
-export function DraftModeBanner() {
+export function DraftModeBanner({ presentation }: { presentation: boolean }) {
   const inPresentation = useIsPresentationTool();
-  if (inPresentation !== false) return null;
+  if (presentation && inPresentation !== false) return null;
   return (
     <div
       role="status"

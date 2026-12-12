@@ -1,4 +1,4 @@
-export const cmsNames = ['memory', 'sanity'] as const;
+export const cmsNames = ['memory', 'sanity', 'wordpress'] as const;
 export type CmsName = (typeof cmsNames)[number];
 
 /**
