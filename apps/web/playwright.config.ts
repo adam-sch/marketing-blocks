@@ -6,6 +6,8 @@ export default defineConfig({
   testDir: './e2e',
   fullyParallel: true,
   forbidOnly: Boolean(process.env.CI),
+  // Visual snapshots run on their own (`test:visual`), in the Playwright image.
+  grepInvert: process.env.VISUAL ? undefined : /@visual/,
   retries: 0,
   reporter: process.env.CI ? [['list'], ['html', { open: 'never' }]] : 'list',
   use: {
@@ -18,7 +20,7 @@ export default defineConfig({
   ],
   // Tests run against the production build with the sample content: run `pnpm build` first.
   webServer: {
-    command: `pnpm exec next start -p ${PORT}`,
+    command: `npx next start -p ${PORT}`,
     url: `http://localhost:${PORT}/robots.txt`,
     reuseExistingServer: !process.env.CI,
     env: { CMS: 'memory' },

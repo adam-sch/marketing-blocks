@@ -13,7 +13,9 @@
     "start": "next start -H 0.0.0.0",
     "typecheck": "tsc -p tsconfig.json",
     "test": "vitest run",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "test:visual": "VISUAL=1 playwright test --grep @visual",
+    "test:visual:docker": "scripts/visual-docker.sh"
   },
   "dependencies": {
     "@marketing-blocks/adapter-sanity": "workspace:*",
