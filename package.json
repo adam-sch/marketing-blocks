@@ -12,11 +12,12 @@
   "scripts": {
     "build": "pnpm -r run build",
     "build-storybook": "pnpm --filter @marketing-blocks/blocks build-storybook",
-    "check": "pnpm typecheck && pnpm lint && pnpm test && pnpm build && pnpm build-storybook",
+    "check": "pnpm lint && pnpm build && pnpm typecheck && pnpm test && pnpm test:e2e && pnpm build-storybook",
     "lint": "biome check .",
     "lint:fix": "biome check --write .",
     "storybook": "pnpm --filter @marketing-blocks/blocks storybook",
     "test": "pnpm -r run test",
+    "test:e2e": "pnpm --filter @marketing-blocks/web test:e2e",
     "typecheck": "pnpm -r run typecheck"
   },
   "devDependencies": {

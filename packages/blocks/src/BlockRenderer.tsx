@@ -28,6 +28,11 @@ export interface BlockRendererProps {
   /** Resource list results by block key, from `loadResourceLists`. */
   resources?: ResourceResultsByBlock;
   components?: Partial<BlockComponents>;
+  /**
+   * Position of the first block on the page, when a page renders its blocks
+   * in several groups. Only a hero at position 0 is treated as the LCP image.
+   */
+  firstIndex?: number;
 }
 
 const noResults: ResourceResults = { items: [], total: 0 };
@@ -85,7 +90,8 @@ function renderBlock(block: Block, index: number, props: BlockRendererProps): Re
 
 /** Renders a page's blocks in order, picking the component for each block type. */
 export function BlockRenderer(props: BlockRendererProps) {
+  const firstIndex = props.firstIndex ?? 0;
   return props.blocks.map((block, index) => (
-    <Fragment key={block.key}>{renderBlock(block, index, props)}</Fragment>
+    <Fragment key={block.key}>{renderBlock(block, firstIndex + index, props)}</Fragment>
   ));
 }
