@@ -45,12 +45,13 @@ jobs:
       - name: Build packages
         run: pnpm build
 
-      - name: Check the Sanity schema
+      - name: Check the Sanity schema and generated types
         run: |
           pnpm --filter @marketing-blocks/sanity-studio schema:validate
           pnpm --filter @marketing-blocks/sanity-studio exec sanity schema extract --path schema.json --force
-          git diff --exit-code -- cms/sanity/schema.json || {
-            echo "::error::cms/sanity/schema.json is out of date. Run pnpm --filter @marketing-blocks/sanity-studio schema:extract and commit it."
+          pnpm --filter @marketing-blocks/sanity-studio typegen
+          git diff --exit-code -- cms/sanity/schema.json packages/adapter-sanity/src/sanity.types.ts || {
+            echo "::error::The Sanity schema or query types are out of date. Run schema:extract and typegen in cms/sanity, then commit the results."
             exit 1
           }
 

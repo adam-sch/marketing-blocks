@@ -7,7 +7,13 @@
   },
   "files": {
     "ignoreUnknown": true,
-    "includes": ["**", "!pnpm-lock.yaml", "!packages/content/assets", "!cms/sanity/schema.json"]
+    "includes": [
+      "**",
+      "!pnpm-lock.yaml",
+      "!packages/content/assets",
+      "!cms/sanity/schema.json",
+      "!packages/adapter-sanity/src/sanity.types.ts"
+    ]
   },
   "formatter": {
     "enabled": true,

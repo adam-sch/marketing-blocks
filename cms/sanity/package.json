@@ -35,6 +35,7 @@
     "schema:extract": "pnpm --filter @marketing-blocks/content build && sanity schema extract --path schema.json --force",
     "schema:validate": "sanity schema validate",
     "typecheck": "tsc -p tsconfig.json",
-    "test": "vitest run"
+    "test": "vitest run",
+    "typegen": "sanity typegen generate"
   }
 }
