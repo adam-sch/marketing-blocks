@@ -55,6 +55,7 @@ flowchart LR
 
 - [ADR 001: normalize CMS data at the adapter boundary](docs/adr/001-normalize-at-adapter-boundary.md)
 - [ADR 002: prerender every page, and keep filtered views blocking](docs/adr/002-rendering-and-routing.md)
+- [ADR 003: cache CMS reads until a publish expires them](docs/adr/003-caching-and-revalidation.md)
 - **TypeScript 7 and Biome.** TypeScript 7 is the current release, but `typescript-eslint` doesn't support it yet, so Biome handles linting and formatting. Storybook still needs the TypeScript 6 API to read prop types, so `packages/blocks` installs both side by side.
 - **Source condition for development.** Packages export their TypeScript source under a custom `@marketing-blocks/source` condition. Typecheck, tests, and Storybook use the source directly; `pnpm build` emits `dist/` with declarations for everything else.
 
@@ -74,6 +75,7 @@ export default async function CmsPage({ params }: Props) {
 - Every page prerenders, including the resource center's default view. Filtered views (`?topic=security`) are rewritten by `proxy.ts` to a route that renders before responding, so the results are in the HTML without JavaScript. [ADR 002](docs/adr/002-rendering-and-routing.md) explains why.
 - `parseResourceQuery` treats the URL as untrusted: unknown types and topics are ignored, the page number is clamped, and search text is trimmed and capped.
 - CMS redirects answer with a real `308` or `307` from `proxy.ts`, and unknown paths with a real `404`.
+- CMS reads are cached until a publish: a signed Sanity webhook to `/api/revalidate` expires them. [ADR 003](docs/adr/003-caching-and-revalidation.md) covers the trade-offs.
 - Styles: import Tailwind, then `@import "@marketing-blocks/blocks/styles.css";`. Set `--mb-font-display`, `--mb-font-heading`, and `--mb-font-body` with `next/font` to load Outfit, Inter, and Lato.
 
 ## Run it locally
