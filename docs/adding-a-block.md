@@ -41,6 +41,8 @@ A block touches every layer, from the content model to each CMS. Work through th
 - [ ] Add a case to `mapAcmeBlock` in `packages/adapter-wordpress/src/mappers/blocks.ts`, and a unit test for anything beyond copying attributes.
 - [ ] Add the block to the kitchen-sink page, then reseed WordPress and re-record the fixtures (see the adapter's [README](../packages/adapter-wordpress/README.md#tests)). The round-trip test fails until the mapped block deep-equals the sample content.
 
-## Contract
+## Contract and snapshots
 
 - [ ] Run `pnpm --filter @marketing-blocks/contract test`. With the block in the kitchen-sink page and the WordPress fixtures re-recorded, the memory, Sanity, and WordPress adapters must produce deep-equal pages.
+- [ ] Adding the block to the kitchen-sink page changes its visual snapshots. Run `pnpm --filter @marketing-blocks/web test:visual:docker --update-snapshots` after `pnpm build`, check the new images, and commit them.
+- [ ] Run `pnpm --filter @marketing-blocks/web test:e2e`. If the block ships client JavaScript and a route goes over its budget in `apps/web/js-budgets.json`, make the code smaller, or raise the budget in the same pull request and say why.
