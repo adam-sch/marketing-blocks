@@ -1,0 +1,32 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "acme/form-embed",
+  "title": "Form embed",
+  "category": "acme",
+  "icon": "feedback",
+  "description": "A HubSpot, Marketo, or custom form.",
+  "textdomain": "acme-blocks",
+  "supports": {
+    "anchor": true,
+    "html": false,
+    "className": false,
+    "customClassName": false
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "intro": {
+      "type": "string"
+    },
+    "provider": {
+      "type": "string",
+      "enum": ["hubspot", "marketo", "custom"],
+      "default": "hubspot"
+    },
+    "formId": {
+      "type": "string"
+    }
+  }
+}

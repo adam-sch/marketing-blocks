@@ -1,0 +1,30 @@
+{
+  "name": "@marketing-blocks/wordpress",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Local WordPress for the marketing-blocks content model, and the acme-blocks plugin.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "wp-scripts build --webpack-src-dir=acme-blocks/src --output-path=acme-blocks/build",
+    "dev": "wp-scripts start --webpack-src-dir=acme-blocks/src --output-path=acme-blocks/build",
+    "start": "pnpm build && wp-env start",
+    "stop": "wp-env stop",
+    "destroy": "wp-env destroy",
+    "wp-env": "wp-env",
+    "seed": "pnpm --filter @marketing-blocks/content build && node seed/write-plan.ts && wp-env run cli wp eval-file wp-content/acme-seed/seed.php",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@wordpress/block-serialization-default-parser": "6.3.0",
+    "@wordpress/env": "12.3.0",
+    "@wordpress/scripts": "37.3.0",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  },
+  "dependencies": {
+    "@marketing-blocks/content": "workspace:*"
+  }
+}
