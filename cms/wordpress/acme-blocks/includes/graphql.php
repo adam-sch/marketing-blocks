@@ -75,6 +75,34 @@ function acme_blocks_register_graphql_types(): void {
 		)
 	);
 
+	// The terms connections sort by name. These keep the order an editor
+	// assigned the terms in, which the taxonomies record (`sort`).
+	$ordered_terms = fn( string $taxonomy ) => function ( Post $post, $args, AppContext $context ) use ( $taxonomy ) {
+		$terms = wp_get_object_terms( $post->databaseId, $taxonomy, array( 'orderby' => 'term_order' ) );
+		if ( is_wp_error( $terms ) ) {
+			return array();
+		}
+		return array_map( fn( WP_Term $term ) => DataSource::resolve_term_object( $term->term_id, $context ), $terms );
+	};
+	register_graphql_field(
+		'AcmeResource',
+		'orderedTypes',
+		array(
+			'type'        => array( 'list_of' => 'AcmeResourceType' ),
+			'description' => __( 'Resource types in the order they were assigned.', 'acme-blocks' ),
+			'resolve'     => $ordered_terms( 'acme_resource_type' ),
+		)
+	);
+	register_graphql_field(
+		'AcmeResource',
+		'orderedTopics',
+		array(
+			'type'        => array( 'list_of' => 'AcmeTopic' ),
+			'description' => __( 'Topics in the order they were assigned.', 'acme-blocks' ),
+			'resolve'     => $ordered_terms( 'acme_topic' ),
+		)
+	);
+
 	register_graphql_object_type(
 		'AcmeSiteSettings',
 		array(
@@ -198,8 +226,24 @@ function acme_blocks_resolve_resource_search( $root, array $args, AppContext $co
 		'no_found_rows'    => false,
 	);
 	$query      = new WP_Query( $query_args );
+	$total      = (int) $query->found_posts;
+	// WP_Query only counts matches when the page has posts. A page past the
+	// end still reports the total, so pagination can link back.
+	if ( 0 === $total && $page > 1 ) {
+		$count = new WP_Query(
+			array_merge(
+				$query_args,
+				array(
+					'posts_per_page' => 1,
+					'offset'         => 0,
+					'fields'         => 'ids',
+				)
+			)
+		);
+		$total = (int) $count->found_posts;
+	}
 	return array(
-		'total' => (int) $query->found_posts,
+		'total' => $total,
 		'items' => array_map( fn( $post ) => DataSource::resolve_post_object( $post->ID, $context ), $query->posts ),
 	);
 }

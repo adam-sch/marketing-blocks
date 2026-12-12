@@ -38,19 +38,20 @@ flowchart LR
     B[Hero, Pricing, FAQ, ...]
   end
   S --> A
-  W -.->|Phase 3| A
+  W --> A
   M --> A
   A -->|validate| Z --> P --> R --> B
 ```
 
-| Package                                              | What it does                                                                                                                                                                                            |
-| ---------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [`packages/content`](packages/content)               | Zod schemas and types for blocks, pages, site settings, resources, and redirects; the `ContentAdapter` interface; validation; URL helpers for resource filters; an in-memory adapter and sample content |
-| [`packages/blocks`](packages/blocks)                 | React components for every block, `BlockRenderer`, design tokens, and Storybook                                                                                                                         |
-| [`packages/adapter-sanity`](packages/adapter-sanity) | GROQ queries, generated query types, and mappers from Sanity documents to the normalized model                                                                                                          |
-| [`cms/sanity`](cms/sanity)                           | Sanity Studio schemas for every block and document, and a script that seeds a dataset with the sample content                                                                                           |
-| [`cms/wordpress`](cms/wordpress)                     | Local WordPress (wp-env), the `acme-blocks` plugin with a block per normalized block, and a WP-CLI seed for the sample content                                                                          |
-| [`apps/web`](apps/web)                               | The Next.js 16 site: prerendered pages, filtered resource views, CMS redirects, and end-to-end tests                                                                                                    |
+| Package                                                    | What it does                                                                                                                                                                                            |
+| ---------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [`packages/content`](packages/content)                     | Zod schemas and types for blocks, pages, site settings, resources, and redirects; the `ContentAdapter` interface; validation; URL helpers for resource filters; an in-memory adapter and sample content |
+| [`packages/blocks`](packages/blocks)                       | React components for every block, `BlockRenderer`, design tokens, and Storybook                                                                                                                         |
+| [`packages/adapter-sanity`](packages/adapter-sanity)       | GROQ queries, generated query types, and mappers from Sanity documents to the normalized model                                                                                                          |
+| [`packages/adapter-wordpress`](packages/adapter-wordpress) | WPGraphQL queries and mappers from Gutenberg blocks, menus, and resources to the normalized model                                                                                                       |
+| [`cms/sanity`](cms/sanity)                                 | Sanity Studio schemas for every block and document, and a script that seeds a dataset with the sample content                                                                                           |
+| [`cms/wordpress`](cms/wordpress)                           | Local WordPress (wp-env), the `acme-blocks` plugin with a block per normalized block, and a WP-CLI seed for the sample content                                                                          |
+| [`apps/web`](apps/web)                                     | The Next.js 16 site: prerendered pages, filtered resource views, CMS redirects, and end-to-end tests                                                                                                    |
 
 ### Key decisions
 

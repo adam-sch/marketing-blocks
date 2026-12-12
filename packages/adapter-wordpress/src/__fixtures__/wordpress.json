@@ -1,0 +1,2113 @@
+{
+  "AcmePageUris {}": {
+    "pages": {
+      "nodes": [
+        {
+          "uri": "/kitchen-sink/",
+          "isFrontPage": false
+        },
+        {
+          "uri": "/resources/",
+          "isFrontPage": false
+        },
+        {
+          "uri": "/pricing/",
+          "isFrontPage": false
+        },
+        {
+          "uri": "/",
+          "isFrontPage": true
+        }
+      ]
+    }
+  },
+  "AcmePage {\"uri\":\"/kitchen-sink/\",\"asPreview\":false}": {
+    "page": {
+      "databaseId": 49,
+      "uri": "/kitchen-sink/",
+      "isFrontPage": false,
+      "rawTitle": "Kitchen sink",
+      "acmeSeo": {
+        "title": "Every block | Acme Cloud",
+        "description": null,
+        "canonicalUrl": null,
+        "noIndex": true,
+        "ogImage": null
+      },
+      "editorBlocks": [
+        {
+          "__typename": "AcmeHero",
+          "name": "acme/hero",
+          "clientId": "d4edb4b3c81d9",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "eyebrow": "Cloud platform",
+            "heading": "Ship, observe, and secure every service from one place",
+            "subheading": "Acme Cloud gives platform teams one workflow for deploys, monitoring, and access control, so product teams can ship without waiting on tickets.",
+            "primaryCta": "{\"label\":\"Start free trial\",\"href\":\"\\/signup\"}",
+            "secondaryCta": "{\"label\":\"Book a demo\",\"href\":\"\\/demo\"}",
+            "media": "{\"kind\":\"image\",\"id\":9,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/hero-dashboard.svg\",\"alt\":\"Acme Cloud dashboard showing service health, deploy activity, and monthly spend\",\"width\":1200,\"height\":900}",
+            "variant": "split"
+          }
+        },
+        {
+          "__typename": "AcmeLogoWall",
+          "name": "acme/logo-wall",
+          "clientId": "c3199eb133b2f",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "heading": "Trusted by teams at these fictional companies",
+            "logos": "[{\"id\":10,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-freight.svg\",\"alt\":\"Acme Freight\",\"width\":200,\"height\":64},{\"id\":11,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-health.svg\",\"alt\":\"Acme Health\",\"width\":200,\"height\":64},{\"id\":12,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-bank.svg\",\"alt\":\"Acme Bank\",\"width\":200,\"height\":64},{\"id\":13,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-energy.svg\",\"alt\":\"Acme Energy\",\"width\":200,\"height\":64},{\"id\":14,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-retail.svg\",\"alt\":\"Acme Retail\",\"width\":200,\"height\":64},{\"id\":15,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-media.svg\",\"alt\":\"Acme Media\",\"width\":200,\"height\":64}]",
+            "marquee": true
+          }
+        },
+        {
+          "__typename": "AcmeFeatureGrid",
+          "name": "acme/feature-grid",
+          "clientId": "033a335e7903b",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "heading": "Everything a platform team needs",
+            "intro": "Replace a stack of point tools with one platform your developers already know how to use.",
+            "columns": 3,
+            "items": "[{\"icon\":\"workflow\",\"title\":\"Golden-path deploys\",\"text\":\"Templates turn a Git push into a reviewed, tested, and tracked release.\",\"link\":{\"label\":\"How deploys work\",\"href\":\"\\/platform\\/deploys\"}},{\"icon\":\"analytics\",\"title\":\"Built-in observability\",\"text\":\"Logs, metrics, and traces arrive pre-wired for every service you ship.\",\"link\":{\"label\":\"See observability\",\"href\":\"\\/platform\\/observability\"}},{\"icon\":\"shield\",\"title\":\"Access you can audit\",\"text\":\"Single sign-on, short-lived credentials, and a full audit trail by default.\",\"link\":{\"label\":\"Security overview\",\"href\":\"\\/security\"}},{\"icon\":\"cloud\",\"title\":\"Any region\",\"text\":\"Run in the region your customers and regulators expect.\"},{\"icon\":\"bolt\",\"title\":\"Fast rollbacks\",\"text\":\"Every release keeps its previous version warm, so rollback takes seconds.\"},{\"icon\":\"support\",\"title\":\"Humans on call\",\"text\":\"Reach an engineer, not a script, on every paid plan.\"}]"
+          }
+        },
+        {
+          "__typename": "AcmeFeatureGrid",
+          "name": "acme/feature-grid",
+          "clientId": "88b1ef2c752ee",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "heading": "Secure by default",
+            "intro": null,
+            "columns": 4,
+            "items": "[{\"icon\":\"lock\",\"title\":\"Encrypted everywhere\",\"text\":\"TLS in transit and encryption at rest.\"},{\"icon\":\"shield\",\"title\":\"Policy checks\",\"text\":\"Block risky deploys before they ship.\"},{\"icon\":\"users\",\"title\":\"SSO and SCIM\",\"text\":\"Provision and remove access from one place.\"},{\"icon\":\"globe\",\"title\":\"Data residency\",\"text\":\"Pin workloads and logs to a region.\"}]"
+          }
+        },
+        {
+          "__typename": "AcmeStats",
+          "name": "acme/stats",
+          "clientId": "f5ba7318e0433",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "heading": "Acme Cloud by the numbers",
+            "items": "[{\"value\":\"99.95%\",\"label\":\"Uptime target\",\"footnote\":\"Sample figure for a fictional company.\"},{\"value\":\"3 min\",\"label\":\"Median deploy time\",\"footnote\":\"Sample figure for a fictional company.\"},{\"value\":\"40%\",\"label\":\"Lower hosting spend\",\"footnote\":\"Sample figure for a fictional company.\"},{\"value\":\"24\\/7\",\"label\":\"Engineer support\",\"footnote\":\"Sample figure for a fictional company.\"}]"
+          }
+        },
+        {
+          "__typename": "AcmeQuote",
+          "name": "acme/quote",
+          "clientId": "f9e4a0b238ed3",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "quote": "We stopped maintaining our own deploy scripts in the first month. Our developers ship on their own now, and the platform team works on the roadmap instead of the queue.",
+            "name": "Jordan Rivera",
+            "role": "Head of Platform",
+            "company": "Acme Freight (fictional)",
+            "avatar": "{\"id\":16,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/avatar-jordan-rivera.svg\",\"alt\":\"\",\"width\":96,\"height\":96}"
+          }
+        },
+        {
+          "__typename": "AcmePricing",
+          "name": "acme/pricing",
+          "clientId": "115081f38a326",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": "plans",
+            "heading": "Choose a plan",
+            "intro": "Sample prices for a fictional product.",
+            "currency": "USD",
+            "defaultPeriod": "annual",
+            "annualNote": "Save 20%",
+            "tiers": "[{\"name\":\"Starter\",\"description\":\"For small teams shipping their first services.\",\"price\":{\"kind\":\"fixed\",\"monthly\":0,\"annual\":0},\"unit\":\"free forever\",\"features\":[\"Up to 3 services\",\"Community support\",\"7-day log retention\"],\"cta\":{\"label\":\"Start free\",\"href\":\"\\/signup?plan=starter\"},\"highlighted\":false},{\"name\":\"Team\",\"description\":\"For growing teams that need guardrails.\",\"price\":{\"kind\":\"fixed\",\"monthly\":25,\"annual\":20},\"unit\":\"per user \\/ month\",\"features\":[\"Unlimited services\",\"Preview environments\",\"30-day log retention\",\"Single sign-on\"],\"cta\":{\"label\":\"Start Team trial\",\"href\":\"\\/signup?plan=team\"},\"highlighted\":true,\"badge\":\"Most popular\"},{\"name\":\"Enterprise\",\"description\":\"For organizations with compliance needs.\",\"price\":{\"kind\":\"custom\",\"label\":\"Custom\"},\"features\":[\"Everything in Team\",\"Audit log export\",\"Data residency\",\"Named engineer\"],\"cta\":{\"label\":\"Talk to sales\",\"href\":\"\\/contact-sales\"},\"highlighted\":false}]"
+          }
+        },
+        {
+          "__typename": "AcmeResourceList",
+          "name": "acme/resource-list",
+          "clientId": "2effe458f41ac",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "heading": "Resource center",
+            "intro": "Guides, reports, and recordings from the Acme Cloud team. All sample content.",
+            "filterTypes": "[\"case-study\",\"ebook\",\"guide\",\"report\",\"webinar\"]",
+            "filterTopics": "[\"compliance\",\"cost-optimization\",\"observability\",\"platform-engineering\",\"security\"]",
+            "showSearch": true,
+            "pageSize": 6
+          }
+        },
+        {
+          "__typename": "AcmeCta",
+          "name": "acme/cta",
+          "clientId": "a578b38ad1d1a",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "heading": "Ready to give your developers a paved road?",
+            "text": "Start free in minutes, or talk to an engineer about your migration.",
+            "buttons": "[{\"label\":\"Start free trial\",\"href\":\"\\/signup\"},{\"label\":\"Talk to sales\",\"href\":\"\\/contact-sales\"}]",
+            "background": "accent"
+          }
+        },
+        {
+          "__typename": "AcmeFaq",
+          "name": "acme/faq",
+          "clientId": "914e20e4648e0",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "heading": "Frequently asked questions"
+          }
+        },
+        {
+          "__typename": "AcmeFaqItem",
+          "name": "acme/faq-item",
+          "clientId": "47af3b3907b36",
+          "parentClientId": "914e20e4648e0",
+          "attributes": {
+            "question": "Can I change plans later?"
+          }
+        },
+        {
+          "__typename": "CoreParagraph",
+          "name": "core/paragraph",
+          "clientId": "81582a835ecdd",
+          "parentClientId": "47af3b3907b36",
+          "attributes": {
+            "content": "Yes. Upgrades apply right away, and downgrades apply at the end of your billing period."
+          }
+        },
+        {
+          "__typename": "AcmeFaqItem",
+          "name": "acme/faq-item",
+          "clientId": "b30fe1e63abeb",
+          "parentClientId": "914e20e4648e0",
+          "attributes": {
+            "question": "What counts as a user?"
+          }
+        },
+        {
+          "__typename": "CoreParagraph",
+          "name": "core/paragraph",
+          "clientId": "d884173e41a7c",
+          "parentClientId": "b30fe1e63abeb",
+          "attributes": {
+            "content": "Anyone who signs in to the dashboard or CLI. <strong>Service accounts are free</strong>."
+          }
+        },
+        {
+          "__typename": "AcmeFaqItem",
+          "name": "acme/faq-item",
+          "clientId": "0e7f53acb2300",
+          "parentClientId": "914e20e4648e0",
+          "attributes": {
+            "question": "Which regions are available?"
+          }
+        },
+        {
+          "__typename": "CoreParagraph",
+          "name": "core/paragraph",
+          "clientId": "2c718f07d542b",
+          "parentClientId": "0e7f53acb2300",
+          "attributes": {
+            "content": "Every plan can deploy to these regions:"
+          }
+        },
+        {
+          "__typename": "CoreList",
+          "name": "core/list",
+          "clientId": "ba74613d6ed9c",
+          "parentClientId": "0e7f53acb2300",
+          "attributes": {
+            "ordered": false
+          }
+        },
+        {
+          "__typename": "CoreListItem",
+          "name": "core/list-item",
+          "clientId": "1cce1ffb7bafb",
+          "parentClientId": "ba74613d6ed9c",
+          "attributes": {
+            "content": "North America (two regions)"
+          }
+        },
+        {
+          "__typename": "CoreListItem",
+          "name": "core/list-item",
+          "clientId": "a2d6aaa42471e",
+          "parentClientId": "ba74613d6ed9c",
+          "attributes": {
+            "content": "Europe (two regions)"
+          }
+        },
+        {
+          "__typename": "CoreListItem",
+          "name": "core/list-item",
+          "clientId": "1f7274c76d397",
+          "parentClientId": "ba74613d6ed9c",
+          "attributes": {
+            "content": "Asia Pacific (one region)"
+          }
+        },
+        {
+          "__typename": "AcmeFaqItem",
+          "name": "acme/faq-item",
+          "clientId": "5a6bbf0459831",
+          "parentClientId": "914e20e4648e0",
+          "attributes": {
+            "question": "Do you offer discounts for nonprofits?"
+          }
+        },
+        {
+          "__typename": "CoreParagraph",
+          "name": "core/paragraph",
+          "clientId": "809da5c6f01af",
+          "parentClientId": "5a6bbf0459831",
+          "attributes": {
+            "content": "Yes. <a href=\"/contact-sales\">Contact our sales team</a> with details about your organization."
+          }
+        },
+        {
+          "__typename": "AcmeRichText",
+          "name": "acme/rich-text",
+          "clientId": "7290ec8689927",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null
+          }
+        },
+        {
+          "__typename": "CoreHeading",
+          "name": "core/heading",
+          "clientId": "aa38c7ad9b5a0",
+          "parentClientId": "7290ec8689927",
+          "attributes": {
+            "content": "Why we built Acme Cloud",
+            "level": 2
+          }
+        },
+        {
+          "__typename": "CoreParagraph",
+          "name": "core/paragraph",
+          "clientId": "6fa27adbdd87f",
+          "parentClientId": "7290ec8689927",
+          "attributes": {
+            "content": "Most platform teams spend their week on <em>tickets</em>, not on the platform. Acme Cloud moves the routine work to <a href=\"/platform/deploys\">self-serve workflows</a> with guardrails built in."
+          }
+        },
+        {
+          "__typename": "CoreHeading",
+          "name": "core/heading",
+          "clientId": "0c65021c60d2b",
+          "parentClientId": "7290ec8689927",
+          "attributes": {
+            "content": "What you get on day one",
+            "level": 3
+          }
+        },
+        {
+          "__typename": "CoreList",
+          "name": "core/list",
+          "clientId": "3d33be2e2f9e5",
+          "parentClientId": "7290ec8689927",
+          "attributes": {
+            "ordered": true
+          }
+        },
+        {
+          "__typename": "CoreListItem",
+          "name": "core/list-item",
+          "clientId": "223292745a0a9",
+          "parentClientId": "3d33be2e2f9e5",
+          "attributes": {
+            "content": "Connect a Git repository."
+          }
+        },
+        {
+          "__typename": "CoreListItem",
+          "name": "core/list-item",
+          "clientId": "d73593aab0d80",
+          "parentClientId": "3d33be2e2f9e5",
+          "attributes": {
+            "content": "Pick a template for your service:\n<ul class=\"wp-block-list\">\n<li>Web app</li>\n\n\n<li>Background worker</li>\n\n\n<li>Scheduled job</li>\n</ul>\nWeb appBackground workerScheduled job"
+          }
+        },
+        {
+          "__typename": "CoreList",
+          "name": "core/list",
+          "clientId": "c3b7aa197dc30",
+          "parentClientId": "d73593aab0d80",
+          "attributes": {
+            "ordered": false
+          }
+        },
+        {
+          "__typename": "CoreListItem",
+          "name": "core/list-item",
+          "clientId": "c7771e78e6ced",
+          "parentClientId": "c3b7aa197dc30",
+          "attributes": {
+            "content": "Web app"
+          }
+        },
+        {
+          "__typename": "CoreListItem",
+          "name": "core/list-item",
+          "clientId": "4c7f6efa740f7",
+          "parentClientId": "c3b7aa197dc30",
+          "attributes": {
+            "content": "Background worker"
+          }
+        },
+        {
+          "__typename": "CoreListItem",
+          "name": "core/list-item",
+          "clientId": "e55fc22058633",
+          "parentClientId": "c3b7aa197dc30",
+          "attributes": {
+            "content": "Scheduled job"
+          }
+        },
+        {
+          "__typename": "CoreListItem",
+          "name": "core/list-item",
+          "clientId": "a5d0d94ba3b83",
+          "parentClientId": "3d33be2e2f9e5",
+          "attributes": {
+            "content": "Push to <code>main</code> and watch it deploy."
+          }
+        },
+        {
+          "__typename": "CoreQuote",
+          "name": "core/quote",
+          "clientId": "645de4dc1230e",
+          "parentClientId": "7290ec8689927",
+          "attributes": {
+            "citation": "Acme Cloud design principles"
+          }
+        },
+        {
+          "__typename": "CoreParagraph",
+          "name": "core/paragraph",
+          "clientId": "0381f38d79537",
+          "parentClientId": "645de4dc1230e",
+          "attributes": {
+            "content": "The best platform is the one developers never notice."
+          }
+        },
+        {
+          "__typename": "CoreImage",
+          "name": "core/image",
+          "clientId": "c584450a1f2e8",
+          "parentClientId": "7290ec8689927",
+          "attributes": {
+            "url": "https://wp.example.com/wp-content/uploads/2026/12/architecture.svg",
+            "alt": "Diagram: code flows from a Git repository through Acme Cloud build, deploy, and observe stages",
+            "caption": "How a commit moves through Acme Cloud.",
+            "width": null,
+            "height": null
+          },
+          "mediaDetails": {
+            "width": 1600,
+            "height": 900
+          }
+        },
+        {
+          "__typename": "CoreButtons",
+          "name": "core/buttons",
+          "clientId": "1b06ce1a88f3f",
+          "parentClientId": "7290ec8689927"
+        },
+        {
+          "__typename": "CoreButton",
+          "name": "core/button",
+          "clientId": "017c89a1e8fae",
+          "parentClientId": "1b06ce1a88f3f",
+          "attributes": {
+            "text": "Read the docs",
+            "url": "/docs"
+          }
+        },
+        {
+          "__typename": "CoreButton",
+          "name": "core/button",
+          "clientId": "c47c327a7d9e7",
+          "parentClientId": "1b06ce1a88f3f",
+          "attributes": {
+            "text": "See pricing",
+            "url": "/pricing"
+          }
+        },
+        {
+          "__typename": "AcmeMedia",
+          "name": "acme/media",
+          "clientId": "4ce545da71910",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "media": "{\"kind\":\"image\",\"id\":17,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/architecture.svg\",\"alt\":\"Diagram: code flows from a Git repository through Acme Cloud build, deploy, and observe stages\",\"width\":1600,\"height\":900}",
+            "caption": "Every commit runs through the same build, deploy, and observe stages."
+          }
+        },
+        {
+          "__typename": "AcmeMedia",
+          "name": "acme/media",
+          "clientId": "2709d1cdd3fe9",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "media": "{\"kind\":\"video\",\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/product-tour.mp4\",\"title\":\"Acme Cloud product tour (sample video)\",\"width\":1280,\"height\":720,\"poster\":{\"id\":19,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/video-poster.svg\",\"alt\":\"\",\"width\":1280,\"height\":720},\"captions\":[{\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/product-tour.en_.vtt\",\"srcLang\":\"en\",\"label\":\"English\"}]}",
+            "caption": "A short sample video with captions."
+          }
+        },
+        {
+          "__typename": "AcmeMedia",
+          "name": "acme/media",
+          "clientId": "355fdd5b01c1f",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "media": "{\"kind\":\"lottie\",\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/pulse.json\",\"label\":\"Animated rings pulse outward from the Acme Cloud mark\",\"loop\":true,\"autoplay\":true,\"poster\":{\"id\":22,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/pulse-poster.svg\",\"alt\":\"\",\"width\":512,\"height\":512}}",
+            "caption": "Lottie animation with a pause control and a static fallback for reduced motion."
+          }
+        },
+        {
+          "__typename": "AcmeFormEmbed",
+          "name": "acme/form-embed",
+          "clientId": "ec604f71f6255",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "heading": "Book a demo",
+            "intro": "Tell us about your platform and we will set up a walkthrough.",
+            "provider": "hubspot",
+            "formId": "sample-demo-request"
+          }
+        }
+      ]
+    },
+    "acmeResourceTypes": {
+      "nodes": [
+        {
+          "slug": "case-study",
+          "name": "Case study"
+        },
+        {
+          "slug": "ebook",
+          "name": "E-book"
+        },
+        {
+          "slug": "guide",
+          "name": "Guide"
+        },
+        {
+          "slug": "report",
+          "name": "Report"
+        },
+        {
+          "slug": "webinar",
+          "name": "Webinar"
+        }
+      ]
+    },
+    "acmeTopics": {
+      "nodes": [
+        {
+          "slug": "compliance",
+          "name": "Compliance"
+        },
+        {
+          "slug": "cost-optimization",
+          "name": "Cost optimization"
+        },
+        {
+          "slug": "observability",
+          "name": "Observability"
+        },
+        {
+          "slug": "platform-engineering",
+          "name": "Platform engineering"
+        },
+        {
+          "slug": "security",
+          "name": "Security"
+        }
+      ]
+    }
+  },
+  "AcmePage {\"uri\":\"/resources/\",\"asPreview\":false}": {
+    "page": {
+      "databaseId": 48,
+      "uri": "/resources/",
+      "isFrontPage": false,
+      "rawTitle": "Resources",
+      "acmeSeo": {
+        "title": "Resources | Acme Cloud",
+        "description": null,
+        "canonicalUrl": null,
+        "noIndex": false,
+        "ogImage": null
+      },
+      "editorBlocks": [
+        {
+          "__typename": "AcmeHero",
+          "name": "acme/hero",
+          "clientId": "404746ac9e162",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "eyebrow": "Resource center",
+            "heading": "Learn how platform teams ship faster",
+            "subheading": "Guides, reports, webinars, and sample case studies.",
+            "primaryCta": null,
+            "secondaryCta": null,
+            "media": null,
+            "variant": "centered"
+          }
+        },
+        {
+          "__typename": "AcmeResourceList",
+          "name": "acme/resource-list",
+          "clientId": "74d01182b077a",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "heading": "Resource center",
+            "intro": "Guides, reports, and recordings from the Acme Cloud team. All sample content.",
+            "filterTypes": "[\"case-study\",\"ebook\",\"guide\",\"report\",\"webinar\"]",
+            "filterTopics": "[\"compliance\",\"cost-optimization\",\"observability\",\"platform-engineering\",\"security\"]",
+            "showSearch": true,
+            "pageSize": 6
+          }
+        }
+      ]
+    },
+    "acmeResourceTypes": {
+      "nodes": [
+        {
+          "slug": "case-study",
+          "name": "Case study"
+        },
+        {
+          "slug": "ebook",
+          "name": "E-book"
+        },
+        {
+          "slug": "guide",
+          "name": "Guide"
+        },
+        {
+          "slug": "report",
+          "name": "Report"
+        },
+        {
+          "slug": "webinar",
+          "name": "Webinar"
+        }
+      ]
+    },
+    "acmeTopics": {
+      "nodes": [
+        {
+          "slug": "compliance",
+          "name": "Compliance"
+        },
+        {
+          "slug": "cost-optimization",
+          "name": "Cost optimization"
+        },
+        {
+          "slug": "observability",
+          "name": "Observability"
+        },
+        {
+          "slug": "platform-engineering",
+          "name": "Platform engineering"
+        },
+        {
+          "slug": "security",
+          "name": "Security"
+        }
+      ]
+    }
+  },
+  "AcmePage {\"uri\":\"/pricing/\",\"asPreview\":false}": {
+    "page": {
+      "databaseId": 47,
+      "uri": "/pricing/",
+      "isFrontPage": false,
+      "rawTitle": "Pricing",
+      "acmeSeo": {
+        "title": "Pricing | Acme Cloud",
+        "description": null,
+        "canonicalUrl": null,
+        "noIndex": false,
+        "ogImage": null
+      },
+      "editorBlocks": [
+        {
+          "__typename": "AcmeHero",
+          "name": "acme/hero",
+          "clientId": "0c1f4e8484030",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "eyebrow": "Pricing",
+            "heading": "Plans that grow with your platform",
+            "subheading": "Start free, then pay per seat. Every plan includes deploys, logs, and metrics.",
+            "primaryCta": "{\"label\":\"Compare plans\",\"href\":\"#plans\"}",
+            "secondaryCta": null,
+            "media": null,
+            "variant": "centered"
+          }
+        },
+        {
+          "__typename": "AcmePricing",
+          "name": "acme/pricing",
+          "clientId": "3cf66c1b04fc8",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": "plans",
+            "heading": "Choose a plan",
+            "intro": "Sample prices for a fictional product.",
+            "currency": "USD",
+            "defaultPeriod": "annual",
+            "annualNote": "Save 20%",
+            "tiers": "[{\"name\":\"Starter\",\"description\":\"For small teams shipping their first services.\",\"price\":{\"kind\":\"fixed\",\"monthly\":0,\"annual\":0},\"unit\":\"free forever\",\"features\":[\"Up to 3 services\",\"Community support\",\"7-day log retention\"],\"cta\":{\"label\":\"Start free\",\"href\":\"\\/signup?plan=starter\"},\"highlighted\":false},{\"name\":\"Team\",\"description\":\"For growing teams that need guardrails.\",\"price\":{\"kind\":\"fixed\",\"monthly\":25,\"annual\":20},\"unit\":\"per user \\/ month\",\"features\":[\"Unlimited services\",\"Preview environments\",\"30-day log retention\",\"Single sign-on\"],\"cta\":{\"label\":\"Start Team trial\",\"href\":\"\\/signup?plan=team\"},\"highlighted\":true,\"badge\":\"Most popular\"},{\"name\":\"Enterprise\",\"description\":\"For organizations with compliance needs.\",\"price\":{\"kind\":\"custom\",\"label\":\"Custom\"},\"features\":[\"Everything in Team\",\"Audit log export\",\"Data residency\",\"Named engineer\"],\"cta\":{\"label\":\"Talk to sales\",\"href\":\"\\/contact-sales\"},\"highlighted\":false}]"
+          }
+        },
+        {
+          "__typename": "AcmeFaq",
+          "name": "acme/faq",
+          "clientId": "d7e43d301bebe",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "heading": "Frequently asked questions"
+          }
+        },
+        {
+          "__typename": "AcmeFaqItem",
+          "name": "acme/faq-item",
+          "clientId": "6bac21c667e18",
+          "parentClientId": "d7e43d301bebe",
+          "attributes": {
+            "question": "Can I change plans later?"
+          }
+        },
+        {
+          "__typename": "CoreParagraph",
+          "name": "core/paragraph",
+          "clientId": "3d8d29ffbb3a8",
+          "parentClientId": "6bac21c667e18",
+          "attributes": {
+            "content": "Yes. Upgrades apply right away, and downgrades apply at the end of your billing period."
+          }
+        },
+        {
+          "__typename": "AcmeFaqItem",
+          "name": "acme/faq-item",
+          "clientId": "e8223b416f6c9",
+          "parentClientId": "d7e43d301bebe",
+          "attributes": {
+            "question": "What counts as a user?"
+          }
+        },
+        {
+          "__typename": "CoreParagraph",
+          "name": "core/paragraph",
+          "clientId": "b8c69ba629dbc",
+          "parentClientId": "e8223b416f6c9",
+          "attributes": {
+            "content": "Anyone who signs in to the dashboard or CLI. <strong>Service accounts are free</strong>."
+          }
+        },
+        {
+          "__typename": "AcmeFaqItem",
+          "name": "acme/faq-item",
+          "clientId": "53050d4188e9a",
+          "parentClientId": "d7e43d301bebe",
+          "attributes": {
+            "question": "Which regions are available?"
+          }
+        },
+        {
+          "__typename": "CoreParagraph",
+          "name": "core/paragraph",
+          "clientId": "2481b9ce663bd",
+          "parentClientId": "53050d4188e9a",
+          "attributes": {
+            "content": "Every plan can deploy to these regions:"
+          }
+        },
+        {
+          "__typename": "CoreList",
+          "name": "core/list",
+          "clientId": "9839239cbc2cf",
+          "parentClientId": "53050d4188e9a",
+          "attributes": {
+            "ordered": false
+          }
+        },
+        {
+          "__typename": "CoreListItem",
+          "name": "core/list-item",
+          "clientId": "087bbe87949fe",
+          "parentClientId": "9839239cbc2cf",
+          "attributes": {
+            "content": "North America (two regions)"
+          }
+        },
+        {
+          "__typename": "CoreListItem",
+          "name": "core/list-item",
+          "clientId": "0caad5719b247",
+          "parentClientId": "9839239cbc2cf",
+          "attributes": {
+            "content": "Europe (two regions)"
+          }
+        },
+        {
+          "__typename": "CoreListItem",
+          "name": "core/list-item",
+          "clientId": "2cf912060add2",
+          "parentClientId": "9839239cbc2cf",
+          "attributes": {
+            "content": "Asia Pacific (one region)"
+          }
+        },
+        {
+          "__typename": "AcmeFaqItem",
+          "name": "acme/faq-item",
+          "clientId": "9dda79374f65b",
+          "parentClientId": "d7e43d301bebe",
+          "attributes": {
+            "question": "Do you offer discounts for nonprofits?"
+          }
+        },
+        {
+          "__typename": "CoreParagraph",
+          "name": "core/paragraph",
+          "clientId": "783b8c5f8d45a",
+          "parentClientId": "9dda79374f65b",
+          "attributes": {
+            "content": "Yes. <a href=\"/contact-sales\">Contact our sales team</a> with details about your organization."
+          }
+        },
+        {
+          "__typename": "AcmeCta",
+          "name": "acme/cta",
+          "clientId": "526376d4c2552",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "heading": "Still comparing plans?",
+            "text": "Our team can walk you through pricing for your setup.",
+            "buttons": "[{\"label\":\"Book a call\",\"href\":\"\\/demo\"}]",
+            "background": "band"
+          }
+        }
+      ]
+    },
+    "acmeResourceTypes": {
+      "nodes": [
+        {
+          "slug": "case-study",
+          "name": "Case study"
+        },
+        {
+          "slug": "ebook",
+          "name": "E-book"
+        },
+        {
+          "slug": "guide",
+          "name": "Guide"
+        },
+        {
+          "slug": "report",
+          "name": "Report"
+        },
+        {
+          "slug": "webinar",
+          "name": "Webinar"
+        }
+      ]
+    },
+    "acmeTopics": {
+      "nodes": [
+        {
+          "slug": "compliance",
+          "name": "Compliance"
+        },
+        {
+          "slug": "cost-optimization",
+          "name": "Cost optimization"
+        },
+        {
+          "slug": "observability",
+          "name": "Observability"
+        },
+        {
+          "slug": "platform-engineering",
+          "name": "Platform engineering"
+        },
+        {
+          "slug": "security",
+          "name": "Security"
+        }
+      ]
+    }
+  },
+  "AcmePage {\"uri\":\"/\",\"asPreview\":false}": {
+    "page": {
+      "databaseId": 46,
+      "uri": "/",
+      "isFrontPage": true,
+      "rawTitle": "Home",
+      "acmeSeo": {
+        "title": "Acme Cloud: one platform for deploys, observability, and access",
+        "description": "Give product teams a paved road to production. Sample site.",
+        "canonicalUrl": null,
+        "noIndex": false,
+        "ogImage": null
+      },
+      "editorBlocks": [
+        {
+          "__typename": "AcmeHero",
+          "name": "acme/hero",
+          "clientId": "5014f54318e10",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "eyebrow": "Cloud platform",
+            "heading": "Ship, observe, and secure every service from one place",
+            "subheading": "Acme Cloud gives platform teams one workflow for deploys, monitoring, and access control, so product teams can ship without waiting on tickets.",
+            "primaryCta": "{\"label\":\"Start free trial\",\"href\":\"\\/signup\"}",
+            "secondaryCta": "{\"label\":\"Book a demo\",\"href\":\"\\/demo\"}",
+            "media": "{\"kind\":\"image\",\"id\":9,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/hero-dashboard.svg\",\"alt\":\"Acme Cloud dashboard showing service health, deploy activity, and monthly spend\",\"width\":1200,\"height\":900}",
+            "variant": "split"
+          }
+        },
+        {
+          "__typename": "AcmeLogoWall",
+          "name": "acme/logo-wall",
+          "clientId": "8487ca301ca6e",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "heading": "Trusted by teams at these fictional companies",
+            "logos": "[{\"id\":10,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-freight.svg\",\"alt\":\"Acme Freight\",\"width\":200,\"height\":64},{\"id\":11,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-health.svg\",\"alt\":\"Acme Health\",\"width\":200,\"height\":64},{\"id\":12,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-bank.svg\",\"alt\":\"Acme Bank\",\"width\":200,\"height\":64},{\"id\":13,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-energy.svg\",\"alt\":\"Acme Energy\",\"width\":200,\"height\":64},{\"id\":14,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-retail.svg\",\"alt\":\"Acme Retail\",\"width\":200,\"height\":64},{\"id\":15,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-media.svg\",\"alt\":\"Acme Media\",\"width\":200,\"height\":64}]",
+            "marquee": true
+          }
+        },
+        {
+          "__typename": "AcmeFeatureGrid",
+          "name": "acme/feature-grid",
+          "clientId": "c93a3226fa017",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "heading": "Everything a platform team needs",
+            "intro": "Replace a stack of point tools with one platform your developers already know how to use.",
+            "columns": 3,
+            "items": "[{\"icon\":\"workflow\",\"title\":\"Golden-path deploys\",\"text\":\"Templates turn a Git push into a reviewed, tested, and tracked release.\",\"link\":{\"label\":\"How deploys work\",\"href\":\"\\/platform\\/deploys\"}},{\"icon\":\"analytics\",\"title\":\"Built-in observability\",\"text\":\"Logs, metrics, and traces arrive pre-wired for every service you ship.\",\"link\":{\"label\":\"See observability\",\"href\":\"\\/platform\\/observability\"}},{\"icon\":\"shield\",\"title\":\"Access you can audit\",\"text\":\"Single sign-on, short-lived credentials, and a full audit trail by default.\",\"link\":{\"label\":\"Security overview\",\"href\":\"\\/security\"}},{\"icon\":\"cloud\",\"title\":\"Any region\",\"text\":\"Run in the region your customers and regulators expect.\"},{\"icon\":\"bolt\",\"title\":\"Fast rollbacks\",\"text\":\"Every release keeps its previous version warm, so rollback takes seconds.\"},{\"icon\":\"support\",\"title\":\"Humans on call\",\"text\":\"Reach an engineer, not a script, on every paid plan.\"}]"
+          }
+        },
+        {
+          "__typename": "AcmeStats",
+          "name": "acme/stats",
+          "clientId": "b06cdaae14ae5",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "heading": "Acme Cloud by the numbers",
+            "items": "[{\"value\":\"99.95%\",\"label\":\"Uptime target\",\"footnote\":\"Sample figure for a fictional company.\"},{\"value\":\"3 min\",\"label\":\"Median deploy time\",\"footnote\":\"Sample figure for a fictional company.\"},{\"value\":\"40%\",\"label\":\"Lower hosting spend\",\"footnote\":\"Sample figure for a fictional company.\"},{\"value\":\"24\\/7\",\"label\":\"Engineer support\",\"footnote\":\"Sample figure for a fictional company.\"}]"
+          }
+        },
+        {
+          "__typename": "AcmeQuote",
+          "name": "acme/quote",
+          "clientId": "a6674ca92d0c9",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "quote": "We stopped maintaining our own deploy scripts in the first month. Our developers ship on their own now, and the platform team works on the roadmap instead of the queue.",
+            "name": "Jordan Rivera",
+            "role": "Head of Platform",
+            "company": "Acme Freight (fictional)",
+            "avatar": "{\"id\":16,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/avatar-jordan-rivera.svg\",\"alt\":\"\",\"width\":96,\"height\":96}"
+          }
+        },
+        {
+          "__typename": "AcmeCta",
+          "name": "acme/cta",
+          "clientId": "579dcb51f8e22",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "heading": "Ready to give your developers a paved road?",
+            "text": "Start free in minutes, or talk to an engineer about your migration.",
+            "buttons": "[{\"label\":\"Start free trial\",\"href\":\"\\/signup\"},{\"label\":\"Talk to sales\",\"href\":\"\\/contact-sales\"}]",
+            "background": "accent"
+          }
+        }
+      ]
+    },
+    "acmeResourceTypes": {
+      "nodes": [
+        {
+          "slug": "case-study",
+          "name": "Case study"
+        },
+        {
+          "slug": "ebook",
+          "name": "E-book"
+        },
+        {
+          "slug": "guide",
+          "name": "Guide"
+        },
+        {
+          "slug": "report",
+          "name": "Report"
+        },
+        {
+          "slug": "webinar",
+          "name": "Webinar"
+        }
+      ]
+    },
+    "acmeTopics": {
+      "nodes": [
+        {
+          "slug": "compliance",
+          "name": "Compliance"
+        },
+        {
+          "slug": "cost-optimization",
+          "name": "Cost optimization"
+        },
+        {
+          "slug": "observability",
+          "name": "Observability"
+        },
+        {
+          "slug": "platform-engineering",
+          "name": "Platform engineering"
+        },
+        {
+          "slug": "security",
+          "name": "Security"
+        }
+      ]
+    }
+  },
+  "AcmePage {\"uri\":\"/home/\",\"asPreview\":false}": {
+    "page": {
+      "databaseId": 46,
+      "uri": "/",
+      "isFrontPage": true,
+      "rawTitle": "Home",
+      "acmeSeo": {
+        "title": "Acme Cloud: one platform for deploys, observability, and access",
+        "description": "Give product teams a paved road to production. Sample site.",
+        "canonicalUrl": null,
+        "noIndex": false,
+        "ogImage": null
+      },
+      "editorBlocks": [
+        {
+          "__typename": "AcmeHero",
+          "name": "acme/hero",
+          "clientId": "5014f54318e10",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "eyebrow": "Cloud platform",
+            "heading": "Ship, observe, and secure every service from one place",
+            "subheading": "Acme Cloud gives platform teams one workflow for deploys, monitoring, and access control, so product teams can ship without waiting on tickets.",
+            "primaryCta": "{\"label\":\"Start free trial\",\"href\":\"\\/signup\"}",
+            "secondaryCta": "{\"label\":\"Book a demo\",\"href\":\"\\/demo\"}",
+            "media": "{\"kind\":\"image\",\"id\":9,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/hero-dashboard.svg\",\"alt\":\"Acme Cloud dashboard showing service health, deploy activity, and monthly spend\",\"width\":1200,\"height\":900}",
+            "variant": "split"
+          }
+        },
+        {
+          "__typename": "AcmeLogoWall",
+          "name": "acme/logo-wall",
+          "clientId": "8487ca301ca6e",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "heading": "Trusted by teams at these fictional companies",
+            "logos": "[{\"id\":10,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-freight.svg\",\"alt\":\"Acme Freight\",\"width\":200,\"height\":64},{\"id\":11,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-health.svg\",\"alt\":\"Acme Health\",\"width\":200,\"height\":64},{\"id\":12,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-bank.svg\",\"alt\":\"Acme Bank\",\"width\":200,\"height\":64},{\"id\":13,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-energy.svg\",\"alt\":\"Acme Energy\",\"width\":200,\"height\":64},{\"id\":14,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-retail.svg\",\"alt\":\"Acme Retail\",\"width\":200,\"height\":64},{\"id\":15,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/acme-media.svg\",\"alt\":\"Acme Media\",\"width\":200,\"height\":64}]",
+            "marquee": true
+          }
+        },
+        {
+          "__typename": "AcmeFeatureGrid",
+          "name": "acme/feature-grid",
+          "clientId": "c93a3226fa017",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "heading": "Everything a platform team needs",
+            "intro": "Replace a stack of point tools with one platform your developers already know how to use.",
+            "columns": 3,
+            "items": "[{\"icon\":\"workflow\",\"title\":\"Golden-path deploys\",\"text\":\"Templates turn a Git push into a reviewed, tested, and tracked release.\",\"link\":{\"label\":\"How deploys work\",\"href\":\"\\/platform\\/deploys\"}},{\"icon\":\"analytics\",\"title\":\"Built-in observability\",\"text\":\"Logs, metrics, and traces arrive pre-wired for every service you ship.\",\"link\":{\"label\":\"See observability\",\"href\":\"\\/platform\\/observability\"}},{\"icon\":\"shield\",\"title\":\"Access you can audit\",\"text\":\"Single sign-on, short-lived credentials, and a full audit trail by default.\",\"link\":{\"label\":\"Security overview\",\"href\":\"\\/security\"}},{\"icon\":\"cloud\",\"title\":\"Any region\",\"text\":\"Run in the region your customers and regulators expect.\"},{\"icon\":\"bolt\",\"title\":\"Fast rollbacks\",\"text\":\"Every release keeps its previous version warm, so rollback takes seconds.\"},{\"icon\":\"support\",\"title\":\"Humans on call\",\"text\":\"Reach an engineer, not a script, on every paid plan.\"}]"
+          }
+        },
+        {
+          "__typename": "AcmeStats",
+          "name": "acme/stats",
+          "clientId": "b06cdaae14ae5",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "heading": "Acme Cloud by the numbers",
+            "items": "[{\"value\":\"99.95%\",\"label\":\"Uptime target\",\"footnote\":\"Sample figure for a fictional company.\"},{\"value\":\"3 min\",\"label\":\"Median deploy time\",\"footnote\":\"Sample figure for a fictional company.\"},{\"value\":\"40%\",\"label\":\"Lower hosting spend\",\"footnote\":\"Sample figure for a fictional company.\"},{\"value\":\"24\\/7\",\"label\":\"Engineer support\",\"footnote\":\"Sample figure for a fictional company.\"}]"
+          }
+        },
+        {
+          "__typename": "AcmeQuote",
+          "name": "acme/quote",
+          "clientId": "a6674ca92d0c9",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "quote": "We stopped maintaining our own deploy scripts in the first month. Our developers ship on their own now, and the platform team works on the roadmap instead of the queue.",
+            "name": "Jordan Rivera",
+            "role": "Head of Platform",
+            "company": "Acme Freight (fictional)",
+            "avatar": "{\"id\":16,\"src\":\"https:\\/\\/wp.example.com\\/wp-content\\/uploads\\/2026\\/12\\/avatar-jordan-rivera.svg\",\"alt\":\"\",\"width\":96,\"height\":96}"
+          }
+        },
+        {
+          "__typename": "AcmeCta",
+          "name": "acme/cta",
+          "clientId": "579dcb51f8e22",
+          "parentClientId": null,
+          "attributes": {
+            "anchor": null,
+            "heading": "Ready to give your developers a paved road?",
+            "text": "Start free in minutes, or talk to an engineer about your migration.",
+            "buttons": "[{\"label\":\"Start free trial\",\"href\":\"\\/signup\"},{\"label\":\"Talk to sales\",\"href\":\"\\/contact-sales\"}]",
+            "background": "accent"
+          }
+        }
+      ]
+    },
+    "acmeResourceTypes": {
+      "nodes": [
+        {
+          "slug": "case-study",
+          "name": "Case study"
+        },
+        {
+          "slug": "ebook",
+          "name": "E-book"
+        },
+        {
+          "slug": "guide",
+          "name": "Guide"
+        },
+        {
+          "slug": "report",
+          "name": "Report"
+        },
+        {
+          "slug": "webinar",
+          "name": "Webinar"
+        }
+      ]
+    },
+    "acmeTopics": {
+      "nodes": [
+        {
+          "slug": "compliance",
+          "name": "Compliance"
+        },
+        {
+          "slug": "cost-optimization",
+          "name": "Cost optimization"
+        },
+        {
+          "slug": "observability",
+          "name": "Observability"
+        },
+        {
+          "slug": "platform-engineering",
+          "name": "Platform engineering"
+        },
+        {
+          "slug": "security",
+          "name": "Security"
+        }
+      ]
+    }
+  },
+  "AcmePage {\"uri\":\"/missing/\",\"asPreview\":false}": {
+    "page": null,
+    "acmeResourceTypes": {
+      "nodes": [
+        {
+          "slug": "case-study",
+          "name": "Case study"
+        },
+        {
+          "slug": "ebook",
+          "name": "E-book"
+        },
+        {
+          "slug": "guide",
+          "name": "Guide"
+        },
+        {
+          "slug": "report",
+          "name": "Report"
+        },
+        {
+          "slug": "webinar",
+          "name": "Webinar"
+        }
+      ]
+    },
+    "acmeTopics": {
+      "nodes": [
+        {
+          "slug": "compliance",
+          "name": "Compliance"
+        },
+        {
+          "slug": "cost-optimization",
+          "name": "Cost optimization"
+        },
+        {
+          "slug": "observability",
+          "name": "Observability"
+        },
+        {
+          "slug": "platform-engineering",
+          "name": "Platform engineering"
+        },
+        {
+          "slug": "security",
+          "name": "Security"
+        }
+      ]
+    }
+  },
+  "AcmeSiteSettings {}": {
+    "generalSettings": {
+      "url": "https://wp.example.com"
+    },
+    "acmeSiteSettings": {
+      "siteName": "Acme Cloud",
+      "frontendUrl": "https://acme-cloud.example",
+      "legal": "© 2026 Acme Cloud. Acme Cloud is a fictional company used for sample content.",
+      "defaultSeo": {
+        "title": "Acme Cloud",
+        "description": "Deploys, observability, and access control for platform teams. Sample site.",
+        "canonicalUrl": null,
+        "noIndex": false,
+        "ogImage": null
+      }
+    },
+    "primary": {
+      "nodes": [
+        {
+          "id": "cG9zdDo4Mw==",
+          "parentId": "cG9zdDo4Mg==",
+          "order": 1,
+          "label": "Deploys",
+          "url": "/platform/deploys",
+          "description": "Golden-path releases"
+        },
+        {
+          "id": "cG9zdDo4Mg==",
+          "parentId": null,
+          "order": 1,
+          "label": "Platform",
+          "url": "/platform",
+          "description": null
+        },
+        {
+          "id": "cG9zdDo4Ng==",
+          "parentId": null,
+          "order": 2,
+          "label": "Pricing",
+          "url": "/pricing",
+          "description": null
+        },
+        {
+          "id": "cG9zdDo4NA==",
+          "parentId": "cG9zdDo4Mg==",
+          "order": 2,
+          "label": "Observability",
+          "url": "/platform/observability",
+          "description": "Logs, metrics, and traces"
+        },
+        {
+          "id": "cG9zdDo4Nw==",
+          "parentId": null,
+          "order": 3,
+          "label": "Resources",
+          "url": "/resources",
+          "description": null
+        },
+        {
+          "id": "cG9zdDo4NQ==",
+          "parentId": "cG9zdDo4Mg==",
+          "order": 3,
+          "label": "Security",
+          "url": "/security",
+          "description": "Access you can audit"
+        }
+      ]
+    },
+    "cta": {
+      "nodes": [
+        {
+          "id": "cG9zdDo4OA==",
+          "parentId": null,
+          "order": 1,
+          "label": "Start free trial",
+          "url": "/signup",
+          "description": null
+        }
+      ]
+    },
+    "footer": {
+      "nodes": [
+        {
+          "id": "cG9zdDo5NA==",
+          "parentId": "cG9zdDo5Mw==",
+          "order": 1,
+          "label": "Resources",
+          "url": "/resources",
+          "description": null
+        },
+        {
+          "id": "cG9zdDo5MA==",
+          "parentId": "cG9zdDo4OQ==",
+          "order": 1,
+          "label": "Platform",
+          "url": "/platform",
+          "description": null
+        },
+        {
+          "id": "cG9zdDo4OQ==",
+          "parentId": null,
+          "order": 1,
+          "label": "Product",
+          "url": "#",
+          "description": null
+        },
+        {
+          "id": "cG9zdDo5NQ==",
+          "parentId": "cG9zdDo5Mw==",
+          "order": 2,
+          "label": "Docs",
+          "url": "/docs",
+          "description": null
+        },
+        {
+          "id": "cG9zdDo5Mw==",
+          "parentId": null,
+          "order": 2,
+          "label": "Learn",
+          "url": "#",
+          "description": null
+        },
+        {
+          "id": "cG9zdDo5MQ==",
+          "parentId": "cG9zdDo4OQ==",
+          "order": 2,
+          "label": "Pricing",
+          "url": "/pricing",
+          "description": null
+        },
+        {
+          "id": "cG9zdDo5Mg==",
+          "parentId": "cG9zdDo4OQ==",
+          "order": 3,
+          "label": "Security",
+          "url": "/security",
+          "description": null
+        }
+      ]
+    }
+  },
+  "AcmeRedirects {}": {
+    "acmeRedirects": [
+      {
+        "source": "/blog/platform-playbook",
+        "destination": "/resources/platform-engineering-playbook",
+        "permanent": true
+      },
+      {
+        "source": "/learn",
+        "destination": "/resources",
+        "permanent": true
+      },
+      {
+        "source": "/plans",
+        "destination": "/pricing",
+        "permanent": true
+      },
+      {
+        "source": "/spring-webinar",
+        "destination": "/resources?type=webinar",
+        "permanent": false
+      }
+    ]
+  },
+  "AcmeResources {\"type\":null,\"topic\":null,\"search\":null,\"page\":1,\"pageSize\":100}": {
+    "acmeResourceSearch": {
+      "total": 14,
+      "items": [
+        {
+          "databaseId": 28,
+          "slug": "platform-engineering-playbook",
+          "rawTitle": "The platform engineering playbook",
+          "rawExcerpt": "How to plan, staff, and measure an internal platform that teams actually adopt.",
+          "date": "2026-10-28T09:00:00",
+          "orderedTypes": [
+            {
+              "slug": "ebook",
+              "name": "E-book"
+            }
+          ],
+          "orderedTopics": [
+            {
+              "slug": "platform-engineering",
+              "name": "Platform engineering"
+            }
+          ],
+          "featuredImage": {
+            "node": {
+              "sourceUrl": "https://wp.example.com/wp-content/uploads/2026/12/ebook.svg",
+              "altText": "",
+              "mediaDetails": {
+                "width": 640,
+                "height": 360
+              }
+            }
+          },
+          "resourceDetails": {
+            "url": "/resources/platform-engineering-playbook",
+            "gated": true
+          }
+        },
+        {
+          "databaseId": 29,
+          "slug": "cut-cloud-spend-webinar",
+          "rawTitle": "Cutting cloud spend without slowing teams down",
+          "rawExcerpt": "A live walkthrough of budgets, alerts, and right-sizing in Acme Cloud.",
+          "date": "2026-10-14T09:00:00",
+          "orderedTypes": [
+            {
+              "slug": "webinar",
+              "name": "Webinar"
+            }
+          ],
+          "orderedTopics": [
+            {
+              "slug": "cost-optimization",
+              "name": "Cost optimization"
+            }
+          ],
+          "featuredImage": {
+            "node": {
+              "sourceUrl": "https://wp.example.com/wp-content/uploads/2026/12/webinar.svg",
+              "altText": "",
+              "mediaDetails": {
+                "width": 640,
+                "height": 360
+              }
+            }
+          },
+          "resourceDetails": {
+            "url": "/resources/cut-cloud-spend-webinar",
+            "gated": true
+          }
+        },
+        {
+          "databaseId": 30,
+          "slug": "retail-platform-migration",
+          "rawTitle": "Sample case study: moving a retail platform to Acme Cloud",
+          "rawExcerpt": "A fictional retailer consolidates three hosting providers into one platform.",
+          "date": "2026-09-30T09:00:00",
+          "orderedTypes": [
+            {
+              "slug": "case-study",
+              "name": "Case study"
+            }
+          ],
+          "orderedTopics": [
+            {
+              "slug": "platform-engineering",
+              "name": "Platform engineering"
+            },
+            {
+              "slug": "cost-optimization",
+              "name": "Cost optimization"
+            }
+          ],
+          "featuredImage": {
+            "node": {
+              "sourceUrl": "https://wp.example.com/wp-content/uploads/2026/12/case-study.svg",
+              "altText": "",
+              "mediaDetails": {
+                "width": 640,
+                "height": 360
+              }
+            }
+          },
+          "resourceDetails": {
+            "url": "/resources/retail-platform-migration",
+            "gated": false
+          }
+        },
+        {
+          "databaseId": 31,
+          "slug": "zero-trust-networking-guide",
+          "rawTitle": "Zero-trust networking, step by step",
+          "rawExcerpt": "Replace flat networks with identity-aware access, one service at a time.",
+          "date": "2026-09-16T09:00:00",
+          "orderedTypes": [
+            {
+              "slug": "guide",
+              "name": "Guide"
+            }
+          ],
+          "orderedTopics": [
+            {
+              "slug": "security",
+              "name": "Security"
+            }
+          ],
+          "featuredImage": {
+            "node": {
+              "sourceUrl": "https://wp.example.com/wp-content/uploads/2026/12/guide.svg",
+              "altText": "",
+              "mediaDetails": {
+                "width": 640,
+                "height": 360
+              }
+            }
+          },
+          "resourceDetails": {
+            "url": "/resources/zero-trust-networking-guide",
+            "gated": false
+          }
+        },
+        {
+          "databaseId": 32,
+          "slug": "state-of-cloud-operations",
+          "rawTitle": "State of cloud operations (sample report)",
+          "rawExcerpt": "Sample survey data on how operations teams handle deploys, incidents, and cost.",
+          "date": "2026-09-02T09:00:00",
+          "orderedTypes": [
+            {
+              "slug": "report",
+              "name": "Report"
+            }
+          ],
+          "orderedTopics": [
+            {
+              "slug": "observability",
+              "name": "Observability"
+            },
+            {
+              "slug": "cost-optimization",
+              "name": "Cost optimization"
+            }
+          ],
+          "featuredImage": {
+            "node": {
+              "sourceUrl": "https://wp.example.com/wp-content/uploads/2026/12/report.svg",
+              "altText": "",
+              "mediaDetails": {
+                "width": 640,
+                "height": 360
+              }
+            }
+          },
+          "resourceDetails": {
+            "url": "/resources/state-of-cloud-operations",
+            "gated": true
+          }
+        },
+        {
+          "databaseId": 33,
+          "slug": "soc-2-readiness-checklist",
+          "rawTitle": "SOC 2 readiness checklist",
+          "rawExcerpt": "The controls auditors ask about first, and where Acme Cloud covers them.",
+          "date": "2026-08-19T09:00:00",
+          "orderedTypes": [
+            {
+              "slug": "guide",
+              "name": "Guide"
+            }
+          ],
+          "orderedTopics": [
+            {
+              "slug": "compliance",
+              "name": "Compliance"
+            },
+            {
+              "slug": "security",
+              "name": "Security"
+            }
+          ],
+          "featuredImage": {
+            "node": {
+              "sourceUrl": "https://wp.example.com/wp-content/uploads/2026/12/guide.svg",
+              "altText": "",
+              "mediaDetails": {
+                "width": 640,
+                "height": 360
+              }
+            }
+          },
+          "resourceDetails": {
+            "url": "/resources/soc-2-readiness-checklist",
+            "gated": false
+          }
+        },
+        {
+          "databaseId": 34,
+          "slug": "observability-without-noise",
+          "rawTitle": "Observability without the noise",
+          "rawExcerpt": "Set alerts on symptoms users feel, and route everything else to dashboards.",
+          "date": "2026-08-05T09:00:00",
+          "orderedTypes": [
+            {
+              "slug": "webinar",
+              "name": "Webinar"
+            }
+          ],
+          "orderedTopics": [
+            {
+              "slug": "observability",
+              "name": "Observability"
+            }
+          ],
+          "featuredImage": {
+            "node": {
+              "sourceUrl": "https://wp.example.com/wp-content/uploads/2026/12/webinar.svg",
+              "altText": "",
+              "mediaDetails": {
+                "width": 640,
+                "height": 360
+              }
+            }
+          },
+          "resourceDetails": {
+            "url": "/resources/observability-without-noise",
+            "gated": false
+          }
+        },
+        {
+          "databaseId": 35,
+          "slug": "fintech-audit-ready-deploys",
+          "rawTitle": "Sample case study: audit-ready deploys for a fintech team",
+          "rawExcerpt": "A fictional payments team adds approvals and audit trails without slowing releases.",
+          "date": "2026-07-22T09:00:00",
+          "orderedTypes": [
+            {
+              "slug": "case-study",
+              "name": "Case study"
+            }
+          ],
+          "orderedTopics": [
+            {
+              "slug": "compliance",
+              "name": "Compliance"
+            },
+            {
+              "slug": "security",
+              "name": "Security"
+            }
+          ],
+          "featuredImage": {
+            "node": {
+              "sourceUrl": "https://wp.example.com/wp-content/uploads/2026/12/case-study.svg",
+              "altText": "",
+              "mediaDetails": {
+                "width": 640,
+                "height": 360
+              }
+            }
+          },
+          "resourceDetails": {
+            "url": "/resources/fintech-audit-ready-deploys",
+            "gated": false
+          }
+        },
+        {
+          "databaseId": 36,
+          "slug": "golden-paths-ebook",
+          "rawTitle": "Golden paths for internal developer platforms",
+          "rawExcerpt": "Templates, defaults, and guardrails that make the right way the easy way.",
+          "date": "2026-07-08T09:00:00",
+          "orderedTypes": [
+            {
+              "slug": "ebook",
+              "name": "E-book"
+            }
+          ],
+          "orderedTopics": [
+            {
+              "slug": "platform-engineering",
+              "name": "Platform engineering"
+            }
+          ],
+          "featuredImage": {
+            "node": {
+              "sourceUrl": "https://wp.example.com/wp-content/uploads/2026/12/ebook.svg",
+              "altText": "",
+              "mediaDetails": {
+                "width": 640,
+                "height": 360
+              }
+            }
+          },
+          "resourceDetails": {
+            "url": "/resources/golden-paths-ebook",
+            "gated": true
+          }
+        },
+        {
+          "databaseId": 37,
+          "slug": "right-sizing-workloads",
+          "rawTitle": "Right-sizing workloads with usage data",
+          "rawExcerpt": "Use real utilization to pick instance sizes and autoscaling limits.",
+          "date": "2026-06-24T09:00:00",
+          "orderedTypes": [
+            {
+              "slug": "guide",
+              "name": "Guide"
+            }
+          ],
+          "orderedTopics": [
+            {
+              "slug": "cost-optimization",
+              "name": "Cost optimization"
+            }
+          ],
+          "featuredImage": {
+            "node": {
+              "sourceUrl": "https://wp.example.com/wp-content/uploads/2026/12/guide.svg",
+              "altText": "",
+              "mediaDetails": {
+                "width": 640,
+                "height": 360
+              }
+            }
+          },
+          "resourceDetails": {
+            "url": "/resources/right-sizing-workloads",
+            "gated": false
+          }
+        },
+        {
+          "databaseId": 38,
+          "slug": "incident-response-small-teams",
+          "rawTitle": "Incident response for small SRE teams",
+          "rawExcerpt": "On-call rotations, runbooks, and postmortems that fit a team of five.",
+          "date": "2026-06-10T09:00:00",
+          "orderedTypes": [
+            {
+              "slug": "webinar",
+              "name": "Webinar"
+            }
+          ],
+          "orderedTopics": [
+            {
+              "slug": "observability",
+              "name": "Observability"
+            },
+            {
+              "slug": "security",
+              "name": "Security"
+            }
+          ],
+          "featuredImage": {
+            "node": {
+              "sourceUrl": "https://wp.example.com/wp-content/uploads/2026/12/webinar.svg",
+              "altText": "",
+              "mediaDetails": {
+                "width": 640,
+                "height": 360
+              }
+            }
+          },
+          "resourceDetails": {
+            "url": "/resources/incident-response-small-teams",
+            "gated": false
+          }
+        },
+        {
+          "databaseId": 39,
+          "slug": "policy-as-code-in-practice",
+          "rawTitle": "Policy as code in practice",
+          "rawExcerpt": "Write deploy policies once and enforce them in every pipeline.",
+          "date": "2026-05-27T09:00:00",
+          "orderedTypes": [
+            {
+              "slug": "guide",
+              "name": "Guide"
+            }
+          ],
+          "orderedTopics": [
+            {
+              "slug": "compliance",
+              "name": "Compliance"
+            },
+            {
+              "slug": "platform-engineering",
+              "name": "Platform engineering"
+            }
+          ],
+          "featuredImage": {
+            "node": {
+              "sourceUrl": "https://wp.example.com/wp-content/uploads/2026/12/guide.svg",
+              "altText": "",
+              "mediaDetails": {
+                "width": 640,
+                "height": 360
+              }
+            }
+          },
+          "resourceDetails": {
+            "url": "/resources/policy-as-code-in-practice",
+            "gated": false
+          }
+        },
+        {
+          "databaseId": 40,
+          "slug": "health-api-scaling",
+          "rawTitle": "Sample case study: scaling a health-tech API",
+          "rawExcerpt": "A fictional health-tech team handles seasonal traffic spikes with autoscaling.",
+          "date": "2026-05-13T09:00:00",
+          "orderedTypes": [
+            {
+              "slug": "case-study",
+              "name": "Case study"
+            }
+          ],
+          "orderedTopics": [
+            {
+              "slug": "observability",
+              "name": "Observability"
+            }
+          ],
+          "featuredImage": {
+            "node": {
+              "sourceUrl": "https://wp.example.com/wp-content/uploads/2026/12/case-study.svg",
+              "altText": "",
+              "mediaDetails": {
+                "width": 640,
+                "height": 360
+              }
+            }
+          },
+          "resourceDetails": {
+            "url": "/resources/health-api-scaling",
+            "gated": false
+          }
+        },
+        {
+          "databaseId": 41,
+          "slug": "cloud-cost-allocation-report",
+          "rawTitle": "Cloud cost allocation (sample report)",
+          "rawExcerpt": "Sample data on how teams split shared cloud costs across products.",
+          "date": "2026-04-29T09:00:00",
+          "orderedTypes": [
+            {
+              "slug": "report",
+              "name": "Report"
+            }
+          ],
+          "orderedTopics": [
+            {
+              "slug": "cost-optimization",
+              "name": "Cost optimization"
+            }
+          ],
+          "featuredImage": {
+            "node": {
+              "sourceUrl": "https://wp.example.com/wp-content/uploads/2026/12/report.svg",
+              "altText": "",
+              "mediaDetails": {
+                "width": 640,
+                "height": 360
+              }
+            }
+          },
+          "resourceDetails": {
+            "url": "/resources/cloud-cost-allocation-report",
+            "gated": true
+          }
+        }
+      ]
+    }
+  },
+  "AcmeResources {\"type\":\"guide\",\"topic\":null,\"search\":null,\"page\":1,\"pageSize\":2}": {
+    "acmeResourceSearch": {
+      "total": 4,
+      "items": [
+        {
+          "databaseId": 31,
+          "slug": "zero-trust-networking-guide",
+          "rawTitle": "Zero-trust networking, step by step",
+          "rawExcerpt": "Replace flat networks with identity-aware access, one service at a time.",
+          "date": "2026-09-16T09:00:00",
+          "orderedTypes": [
+            {
+              "slug": "guide",
+              "name": "Guide"
+            }
+          ],
+          "orderedTopics": [
+            {
+              "slug": "security",
+              "name": "Security"
+            }
+          ],
+          "featuredImage": {
+            "node": {
+              "sourceUrl": "https://wp.example.com/wp-content/uploads/2026/12/guide.svg",
+              "altText": "",
+              "mediaDetails": {
+                "width": 640,
+                "height": 360
+              }
+            }
+          },
+          "resourceDetails": {
+            "url": "/resources/zero-trust-networking-guide",
+            "gated": false
+          }
+        },
+        {
+          "databaseId": 33,
+          "slug": "soc-2-readiness-checklist",
+          "rawTitle": "SOC 2 readiness checklist",
+          "rawExcerpt": "The controls auditors ask about first, and where Acme Cloud covers them.",
+          "date": "2026-08-19T09:00:00",
+          "orderedTypes": [
+            {
+              "slug": "guide",
+              "name": "Guide"
+            }
+          ],
+          "orderedTopics": [
+            {
+              "slug": "compliance",
+              "name": "Compliance"
+            },
+            {
+              "slug": "security",
+              "name": "Security"
+            }
+          ],
+          "featuredImage": {
+            "node": {
+              "sourceUrl": "https://wp.example.com/wp-content/uploads/2026/12/guide.svg",
+              "altText": "",
+              "mediaDetails": {
+                "width": 640,
+                "height": 360
+              }
+            }
+          },
+          "resourceDetails": {
+            "url": "/resources/soc-2-readiness-checklist",
+            "gated": false
+          }
+        }
+      ]
+    }
+  },
+  "AcmeResources {\"type\":null,\"topic\":\"security\",\"search\":null,\"page\":1,\"pageSize\":3}": {
+    "acmeResourceSearch": {
+      "total": 4,
+      "items": [
+        {
+          "databaseId": 31,
+          "slug": "zero-trust-networking-guide",
+          "rawTitle": "Zero-trust networking, step by step",
+          "rawExcerpt": "Replace flat networks with identity-aware access, one service at a time.",
+          "date": "2026-09-16T09:00:00",
+          "orderedTypes": [
+            {
+              "slug": "guide",
+              "name": "Guide"
+            }
+          ],
+          "orderedTopics": [
+            {
+              "slug": "security",
+              "name": "Security"
+            }
+          ],
+          "featuredImage": {
+            "node": {
+              "sourceUrl": "https://wp.example.com/wp-content/uploads/2026/12/guide.svg",
+              "altText": "",
+              "mediaDetails": {
+                "width": 640,
+                "height": 360
+              }
+            }
+          },
+          "resourceDetails": {
+            "url": "/resources/zero-trust-networking-guide",
+            "gated": false
+          }
+        },
+        {
+          "databaseId": 33,
+          "slug": "soc-2-readiness-checklist",
+          "rawTitle": "SOC 2 readiness checklist",
+          "rawExcerpt": "The controls auditors ask about first, and where Acme Cloud covers them.",
+          "date": "2026-08-19T09:00:00",
+          "orderedTypes": [
+            {
+              "slug": "guide",
+              "name": "Guide"
+            }
+          ],
+          "orderedTopics": [
+            {
+              "slug": "compliance",
+              "name": "Compliance"
+            },
+            {
+              "slug": "security",
+              "name": "Security"
+            }
+          ],
+          "featuredImage": {
+            "node": {
+              "sourceUrl": "https://wp.example.com/wp-content/uploads/2026/12/guide.svg",
+              "altText": "",
+              "mediaDetails": {
+                "width": 640,
+                "height": 360
+              }
+            }
+          },
+          "resourceDetails": {
+            "url": "/resources/soc-2-readiness-checklist",
+            "gated": false
+          }
+        },
+        {
+          "databaseId": 35,
+          "slug": "fintech-audit-ready-deploys",
+          "rawTitle": "Sample case study: audit-ready deploys for a fintech team",
+          "rawExcerpt": "A fictional payments team adds approvals and audit trails without slowing releases.",
+          "date": "2026-07-22T09:00:00",
+          "orderedTypes": [
+            {
+              "slug": "case-study",
+              "name": "Case study"
+            }
+          ],
+          "orderedTopics": [
+            {
+              "slug": "compliance",
+              "name": "Compliance"
+            },
+            {
+              "slug": "security",
+              "name": "Security"
+            }
+          ],
+          "featuredImage": {
+            "node": {
+              "sourceUrl": "https://wp.example.com/wp-content/uploads/2026/12/case-study.svg",
+              "altText": "",
+              "mediaDetails": {
+                "width": 640,
+                "height": 360
+              }
+            }
+          },
+          "resourceDetails": {
+            "url": "/resources/fintech-audit-ready-deploys",
+            "gated": false
+          }
+        }
+      ]
+    }
+  },
+  "AcmeResources {\"type\":\"case-study\",\"topic\":\"security\",\"search\":null,\"page\":1,\"pageSize\":10}": {
+    "acmeResourceSearch": {
+      "total": 1,
+      "items": [
+        {
+          "databaseId": 35,
+          "slug": "fintech-audit-ready-deploys",
+          "rawTitle": "Sample case study: audit-ready deploys for a fintech team",
+          "rawExcerpt": "A fictional payments team adds approvals and audit trails without slowing releases.",
+          "date": "2026-07-22T09:00:00",
+          "orderedTypes": [
+            {
+              "slug": "case-study",
+              "name": "Case study"
+            }
+          ],
+          "orderedTopics": [
+            {
+              "slug": "compliance",
+              "name": "Compliance"
+            },
+            {
+              "slug": "security",
+              "name": "Security"
+            }
+          ],
+          "featuredImage": {
+            "node": {
+              "sourceUrl": "https://wp.example.com/wp-content/uploads/2026/12/case-study.svg",
+              "altText": "",
+              "mediaDetails": {
+                "width": 640,
+                "height": 360
+              }
+            }
+          },
+          "resourceDetails": {
+            "url": "/resources/fintech-audit-ready-deploys",
+            "gated": false
+          }
+        }
+      ]
+    }
+  },
+  "AcmeResources {\"type\":null,\"topic\":null,\"search\":\"cost\",\"page\":2,\"pageSize\":2}": {
+    "acmeResourceSearch": {
+      "total": 2,
+      "items": []
+    }
+  },
+  "AcmeResources {\"type\":null,\"topic\":null,\"search\":\"no such resource\",\"page\":1,\"pageSize\":10}": {
+    "acmeResourceSearch": {
+      "total": 0,
+      "items": []
+    }
+  }
+}
