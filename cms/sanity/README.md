@@ -43,4 +43,18 @@ The Studio reads `@marketing-blocks/content` from its build output, so build tha
 | `schema:validate` | Check the schema for errors                                        |
 | `test`            | Unit tests for the schema                                          |
 
-CI validates the schema and fails if `schema.json` is out of date.
+CI validates the schema and fails if `schema.json` or the generated query types are out of date.
+
+## Sample content
+
+`scripts/seed.ts` writes the Acme Cloud sample content from `@marketing-blocks/content/fixtures` to the dataset: it uploads the images, video, captions, and Lottie file, then writes pages, resources, taxonomy, redirects, and both singletons.
+
+```bash
+pnpm exec sanity login                                       # once, or set SANITY_AUTH_TOKEN
+pnpm --filter @marketing-blocks/sanity-studio seed --dry-run # list what it would write
+pnpm --filter @marketing-blocks/sanity-studio seed
+```
+
+Documents have fixed ids and are written with `createOrReplace`, so running it again resets the sample content instead of duplicating it. Links to seeded pages become page references.
+
+`src/seed/round-trip.test.ts` checks the seed against the adapter: it converts the sample content to Sanity documents, reads them back through the Sanity adapter's real GROQ queries (run locally with groq-js), and requires every page, the site settings, the redirects, and a set of resource queries to equal what the in-memory adapter returns for the same content.
