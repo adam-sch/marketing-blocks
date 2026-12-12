@@ -11,6 +11,7 @@
     "@sanity/vision": "7.0.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
+    "rxjs": "7.8.2",
     "sanity": "7.0.0",
     "styled-components": "6.7.0",
     "zod": "^4.6.7"
@@ -25,12 +26,15 @@
   "exports": {
     ".": {
       "@marketing-blocks/source": "./src/index.ts",
-      "default": "./src/index.ts"
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
     },
     "./package.json": "./package.json"
   },
   "scripts": {
     "dev": "sanity dev --port 3333",
+    "build": "pnpm clean && tsc -p tsconfig.build.json",
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\"",
     "studio:build": "sanity build",
     "deploy": "sanity deploy",
     "schema:extract": "pnpm --filter @marketing-blocks/content build && sanity schema extract --path schema.json --force",

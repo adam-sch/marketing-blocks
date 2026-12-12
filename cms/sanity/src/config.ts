@@ -1,6 +1,7 @@
 import { visionTool } from '@sanity/vision';
 import { defineConfig } from 'sanity';
 import { structureTool } from 'sanity/structure';
+import { presentation } from './presentation.js';
 import { schemaTypes } from './schema-types/index.js';
 import { isSingleton, structure } from './structure.js';
 
@@ -9,6 +10,11 @@ export interface StudioOptions {
   dataset: string;
   /** Where the Studio is mounted, such as `/studio` when embedded in the Next.js app. */
   basePath?: string;
+  /**
+   * The site the Presentation tool previews. Leave it out when the Studio is
+   * embedded in the site; set it to the site's URL for a standalone Studio.
+   */
+  previewOrigin?: string;
 }
 
 /** API version for every query. Pinned so a Sanity API change can't alter results unannounced. */
@@ -18,7 +24,12 @@ export const apiVersion = '2026-12-01';
  * Builds the Studio config. The standalone Studio (`sanity.config.ts`) and the
  * Studio embedded in `apps/web` share it, so the schema has one source.
  */
-export function createStudioConfig({ projectId, dataset, basePath = '/' }: StudioOptions) {
+export function createStudioConfig({
+  projectId,
+  dataset,
+  basePath = '/',
+  previewOrigin,
+}: StudioOptions) {
   return defineConfig({
     name: 'default',
     title: 'Acme Cloud',
@@ -39,6 +50,10 @@ export function createStudioConfig({ projectId, dataset, basePath = '/' }: Studi
             )
           : actions,
     },
-    plugins: [structureTool({ structure }), visionTool({ defaultApiVersion: apiVersion })],
+    plugins: [
+      structureTool({ structure }),
+      presentation(previewOrigin),
+      visionTool({ defaultApiVersion: apiVersion }),
+    ],
   });
 }

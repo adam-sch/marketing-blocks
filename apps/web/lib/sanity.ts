@@ -6,6 +6,9 @@ import { cacheTag } from 'next/cache';
 /** API version for every Sanity query, matching the Studio's. */
 export const SANITY_API_VERSION = '2026-12-01';
 
+/** Where the Studio is embedded in this app. */
+export const STUDIO_PATH = '/studio';
+
 export function sanityConfig() {
   const projectId = process.env.NEXT_PUBLIC_SANITY_PROJECT_ID;
   if (!projectId) {
@@ -25,7 +28,12 @@ export function sanityConfig() {
  */
 export function createSanityContentAdapter({ cacheTags = true } = {}): ContentAdapter {
   const client = createClient({ ...sanityConfig(), useCdn: true });
-  const fetch = createClientFetch({ client, previewToken: process.env.SANITY_API_READ_TOKEN });
+  const fetch = createClientFetch({
+    client,
+    previewToken: process.env.SANITY_API_READ_TOKEN,
+    // Draft reads mark visible text so the Presentation tool can link it to its field.
+    studioUrl: STUDIO_PATH,
+  });
 
   return createSanityAdapter({
     fetch: (request) => {

@@ -61,3 +61,17 @@ test('pages declare a canonical URL', async ({ page }) => {
     'https://acme-cloud.example/pricing',
   );
 });
+
+test('draft mode is off unless the site reads from Sanity with a token', async ({ request }) => {
+  const response = await request.get('/api/draft-mode/enable?sanity-preview-secret=guess', {
+    maxRedirects: 0,
+  });
+  expect(response.status()).toBe(404);
+  expect(response.headers()['set-cookie'] ?? '').not.toContain('__prerender_bypass');
+});
+
+test('the Studio is served at /studio without the site chrome', async ({ request }) => {
+  const response = await request.get('/studio');
+  expect(response.status()).toBe(200);
+  expect(await response.text()).not.toContain('Skip to content');
+});

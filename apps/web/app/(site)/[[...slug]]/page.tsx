@@ -1,7 +1,14 @@
 import type { Metadata } from 'next';
+import { draftMode } from 'next/headers';
 import { notFound, permanentRedirect, redirect } from 'next/navigation';
 import { PageBlocks } from '@/components/page-blocks';
-import { getAllPageSlugs, getPage, getRedirects, getSiteSettings } from '@/lib/content';
+import {
+  getAllPageSlugs,
+  getDraftPage,
+  getPage,
+  getRedirects,
+  getSiteSettings,
+} from '@/lib/content';
 import { pageMetadata } from '@/lib/metadata';
 import { pathForSlug, slugFromParams } from '@/lib/page-segments';
 import { findRedirect } from '@/lib/redirects';
@@ -35,7 +42,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
  */
 export default async function CmsPage({ params }: Props) {
   const slug = slugFromParams((await params).slug);
-  const page = await getPage(slug);
+  const page = (await draftMode()).isEnabled ? await getDraftPage(slug) : await getPage(slug);
 
   if (!page) {
     // proxy.ts answers CMS redirects first. This catches one published since

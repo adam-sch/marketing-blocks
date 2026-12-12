@@ -76,6 +76,7 @@ export default async function CmsPage({ params }: Props) {
 - `parseResourceQuery` treats the URL as untrusted: unknown types and topics are ignored, the page number is clamped, and search text is trimmed and capped.
 - CMS redirects answer with a real `308` or `307` from `proxy.ts`, and unknown paths with a real `404`.
 - CMS reads are cached until a publish: a signed Sanity webhook to `/api/revalidate` expires them. [ADR 003](docs/adr/003-caching-and-revalidation.md) covers the trade-offs.
+- Sanity Studio is embedded at `/studio`. Its Presentation tool previews drafts in draft mode with click-to-edit overlays; see [`apps/web`](apps/web#editing-and-preview).
 - Styles: import Tailwind, then `@import "@marketing-blocks/blocks/styles.css";`. Set `--mb-font-display`, `--mb-font-heading`, and `--mb-font-body` with `next/font` to load Outfit, Inter, and Lato.
 
 ## Run it locally

@@ -31,6 +31,18 @@ To fill a Sanity dataset with the same sample content, run `pnpm --filter @marke
 
 [ADR 002](../../docs/adr/002-rendering-and-routing.md) and [ADR 003](../../docs/adr/003-caching-and-revalidation.md) explain these choices.
 
+## Editing and preview
+
+The Studio is embedded at [`/studio`](http://localhost:3000/studio), built from the shared config in [`cms/sanity`](../../cms/sanity). It needs `NEXT_PUBLIC_SANITY_PROJECT_ID`, and the site's origin (such as `http://localhost:3000`) added as a CORS origin with credentials in the Sanity project's API settings.
+
+The Studio's **Presentation** tool shows the site beside the editor:
+
+1. Presentation calls `/api/draft-mode/enable` with a short-lived secret. The route checks it with `SANITY_API_READ_TOKEN` and turns on Next.js draft mode.
+2. In draft mode, pages read drafts, uncached. Visible text carries stega encoding, so clicking a heading or paragraph in the preview opens its field. Only plain text fields are encoded; see `STEGA_TEXT_FIELDS` in `@marketing-blocks/adapter-sanity`.
+3. Outside Presentation, a banner says drafts are showing and links to `/api/draft-mode/disable`.
+
+Draft mode applies to pages; site settings, navigation, and resources show their published versions.
+
 ## Revalidation webhook
 
 In [sanity.io/manage](https://www.sanity.io/manage), open the project, then **API → Webhooks → Create webhook**:
