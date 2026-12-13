@@ -122,6 +122,8 @@ CMS=wordpress pnpm --filter @marketing-blocks/web dev
 | `pnpm build-storybook` | Static Storybook in `packages/blocks/storybook-static`                           |
 | `pnpm check`           | All of the above, in order                                                       |
 
+To deploy the site and Storybook to Vercel, see [docs/deploy.md](docs/deploy.md).
+
 Story tests run in Chromium through Playwright. Install it once with `pnpm --filter @marketing-blocks/blocks exec playwright install chromium`.
 
 ## Tests and CI

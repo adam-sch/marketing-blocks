@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "cd ../.. && pnpm install --frozen-lockfile",
+  "buildCommand": "cd ../.. && pnpm --filter \"@marketing-blocks/blocks^...\" build && pnpm build-storybook",
+  "outputDirectory": "storybook-static"
+}
