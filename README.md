@@ -6,7 +6,7 @@ A starter for B2B marketing sites: a library of page sections that marketers ass
 
 ![The sample Acme Cloud home page, rendered from fixture data in Storybook](docs/images/home-page.webp)
 
-> **Status:** Phases 1 to 4 of 5 are done: the content model, the block library, the Next.js app, and adapters for Sanity and WordPress, held to one contract by tests. A hosted demo and Storybook come next (see [Roadmap](#roadmap)). All sample content belongs to Acme Cloud, a fictional company.
+> **Status:** Phases 1 to 4 of 5 are done: the content model, the block library, the Next.js app, and adapters for Sanity and WordPress, held to one contract by tests. The [live demo](https://marketing-blocks.vercel.app) serves the sample content, and every block is in the [hosted Storybook](https://marketing-blocks-storybook.vercel.app). A demo that reads from Sanity comes next (see [Roadmap](#roadmap)). All sample content belongs to Acme Cloud, a fictional company.
 
 ## What's in it
 
@@ -122,7 +122,7 @@ CMS=wordpress pnpm --filter @marketing-blocks/web dev
 | `pnpm build-storybook` | Static Storybook in `packages/blocks/storybook-static`                           |
 | `pnpm check`           | All of the above, in order                                                       |
 
-To deploy the site and Storybook to Vercel, see [docs/deploy.md](docs/deploy.md).
+The site is deployed at [marketing-blocks.vercel.app](https://marketing-blocks.vercel.app) and Storybook at [marketing-blocks-storybook.vercel.app](https://marketing-blocks-storybook.vercel.app). To deploy your own copies to Vercel, see [docs/deploy.md](docs/deploy.md).
 
 Story tests run in Chromium through Playwright. Install it once with `pnpm --filter @marketing-blocks/blocks exec playwright install chromium`.
 
