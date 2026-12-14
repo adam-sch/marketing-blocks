@@ -1,6 +1,6 @@
 # Deploying
 
-The demo is two Vercel projects from this one repository: the site (`apps/web`) and Storybook (`packages/blocks`). Each folder has a `vercel.json` with its install and build commands, so the only setting to choose is the root directory.
+The demo is two Vercel projects from this one repository: the site (`apps/web`) and Storybook (`packages/blocks`). Each folder has a `vercel.json` with its install and build commands and its output directory, so the only setting to choose is the root directory.
 
 ## Site
 
