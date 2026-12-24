@@ -10,7 +10,7 @@ const nextConfig: NextConfig = {
     loader: 'custom',
     loaderFile: './lib/image-loader.ts',
   },
-  allowedDevOrigins: ['plexbox', 'plexbox.taileaf539.ts.net'],
+  allowedDevOrigins: ['hamhub', 'hamhub.taileaf539.ts.net', 'plexbox', 'plexbox.taileaf539.ts.net'],
 };
 
 export default nextConfig;
